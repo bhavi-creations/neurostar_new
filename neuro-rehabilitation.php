@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Neuro-Rehabilitation
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Neuro-Rehabilitation
         </nav>
-        <h1 class="ns-hero-title">Neuro-Rehabilitation</h1>
+        <h1 class="ns-hero-title">Neuro-Rehabilitation in Kakinada</h1>
         <p class="ns-hero-subtitle">Comprehensive, multidisciplinary recovery programs for brain, spinal cord, and nerve disorders</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our neuro-rehabilitation department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Neuro-Rehabilitation Department is dedicated to helping individuals recover lost skills, maximize independence, and rebuild their lives after serious neurological conditions. Our expert multidisciplinary team combines advanced neuro-physiotherapy, occupational therapy, speech-language therapy, and cognitive rehabilitation tailored to each patient’s unique neurological needs.
+              Neuro-rehabilitation helps people get back movement, speech and daily skills after a stroke, head injury, spinal cord injury or brain surgery, and with conditions such as Parkinson’s disease. The team works on walking, balance, hand use, speech and swallowing, and shows the family how to help at home. Therapy usually starts as soon as the doctor says it is safe.
             </p>
             <div class="collapse" id="moreNeuroRehabContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">How we can help</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -192,8 +192,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

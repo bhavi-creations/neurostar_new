@@ -15,11 +15,11 @@
 
                     <!-- Breadcrumb -->
                     <div class="breadcrumb-nav">
-                        <a href="#">Home</a> <i class="fa-solid fa-chevron-right mx-1 fs-10"></i> <span>Doctors</span>
+                        <a href="/">Home</a> <i class="fa-solid fa-chevron-right mx-1 fs-10"></i> <span>Doctors</span>
                     </div>
 
                     <!-- Titles -->
-                    <h1 class="main-title">Presenting Our Esteemed Specialists.</h1>
+                    <h1 class="main-title">Doctors at Neurostar Hospital, Kakinada</h1>
                     <h4 class="sub-tagline">Experienced. Dedicated. Compassionate.</h4>
 
                     <!-- Description -->
@@ -33,7 +33,7 @@
                         <div class="stat-item">
                             <i class="fa-solid fa-user-doctor stat-icon"></i>
                             <div>
-                                <div class="stat-number">120+</div>
+                                <div class="stat-number">40+</div>
                                 <div class="stat-label">Expert Doctors</div>
                             </div>
                         </div>
@@ -49,8 +49,8 @@
                         <div class="stat-item">
                             <img src="./assets/img/Experience.png" alt="" style="height:40px; width:40px">
                             <div>
-                                <div class="stat-number">20+</div>
-                                <div class="stat-label">Years of Excellence</div>
+                                <div class="stat-number">2018</div>
+                                <div class="stat-label">Serving Kakinada Since</div>
                             </div>
                         </div>
 
@@ -226,6 +226,22 @@
                         <option value="critical">Critical Care & Anesthesia</option>
 
                         <option value="psychiatry">Psychiatry</option>
+
+                        <option value="cardiology">Cardiology</option>
+
+                        <option value="vascular">Vascular Surgery</option>
+
+                        <option value="medicine">General Medicine</option>
+
+                        <option value="gynecology">Gynecology</option>
+
+                        <option value="pediatrics">Pediatrics</option>
+
+                        <option value="pulmonology">Pulmonology</option>
+
+                        <option value="radiology">Radiology</option>
+
+                        <option value="urology">Urology</option>
                     </select>
                 </div>
                 <div class="col-lg-2 col-md-6 col-6">
@@ -263,7 +279,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/ashok.png" alt="Dr. M. Ashok Kumar" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/ashok.png" alt="Dr. M. Ashok Kumar" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. M. Ashok Kumar</h5>
@@ -282,16 +298,16 @@
 
 
             <!-- Doctor Card 18 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr.v. Guru Kiran Dengeti","specialty":"Cardiologist","qual":"M.B.B.S., MD, (General Medicine ),DM (Cardiology)","exp":"12+ Years Exp.","bio":"A cardiologist specializes in diagnosing and treating heart and cardiovascular conditions.","img":"./assets/img/guru-kiran.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="cardiology" data-doctor='{"name":"Dr. V. Guru Kiran Dengeti","specialty":"Cardiologist","qual":"M.B.B.S., MD, (General Medicine ),DM (Cardiology)","exp":"12+ Years Exp.","bio":"Cardiologist treating heart attack, chest pain, blood pressure and heart rhythm problems.","img":"./assets/img/guru-kiran.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/guru-kiran.png" alt="" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/guru-kiran.png" alt="Dr. V. Guru Kiran Dengeti, cardiologist" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
-                        <h5 class="doctors_section_card_title fw-bold mb-1">Dr.v. Guru Kiran Dengeti</h5>
+                        <h5 class="doctors_section_card_title fw-bold mb-1">Dr. V. Guru Kiran Dengeti</h5>
                         <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Cardiologist</p>
                         <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., MD, (General Medicine ),</p>
                         <!-- <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i></p> -->
@@ -308,13 +324,13 @@
 
 
             <!-- Doctor Card 19 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr.S.V.R.Krishna","specialty":"Vascular & Endovascular Surgeon","qual":"M.B.B.S., MS,DNB","exp":"12+ Years Exp.","bio":"A vascular and endovascular surgeon specializes in diagnosing and treating diseases affecting blood vessels through surgical and minimally invasive procedures.","img":"./assets/img/svr-krishna.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="vascular" data-doctor='{"name":"Dr.S.V.R.Krishna","specialty":"Vascular & Endovascular Surgeon","qual":"M.B.B.S., MS,DNB","exp":"12+ Years Exp.","bio":"Vascular surgeon treating varicose veins, blocked leg arteries and diabetic foot wounds.","img":"./assets/img/svr-krishna.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/svr-krishna.png" alt="" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/svr-krishna.png" alt="Dr. S.V.R. Krishna, vascular surgeon" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr.S.V.R.Krishna</h5>
@@ -342,7 +358,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/Sasthrulu_1.png" alt="Dr. G.V.N.B.R. Sasthrulu" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/Sasthrulu_1.png" alt="Dr. G.V.N.B.R. Sasthrulu" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. G.V.N.B.R. Sasthrulu</h5>
@@ -366,7 +382,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/dani.png" alt="Dr. G. Dani" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/dani.png" alt="Dr. G. Dani" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. G. Dani</h5>
@@ -391,7 +407,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/ratnabushan.png" alt="Dr. Ratna Bhushan" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/ratnabushan.png" alt="Dr. Ratna Bhushan" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Ratna Bhushan</h5>
@@ -414,7 +430,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/ramakrishna.png" alt="Dr. Rama Krishna" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/ramakrishna.png" alt="Dr. Rama Krishna" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Rama Krishna</h5>
@@ -437,7 +453,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/laxmanprasad.png" alt="Dr.G.Laxman Prasad" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/laxmanprasad.png" alt="Dr.G.Laxman Prasad" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr.G.Laxman Prasad</h5>
@@ -459,7 +475,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/praveenrevu.png" alt="Dr. Praveen Revu" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/praveenrevu.png" alt="Dr. Praveen Revu" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Praveen Revu</h5>
@@ -483,7 +499,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/akhila.png" alt="Dr. Akhila .S" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/akhila.png" alt="Dr. Akhila .S" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Akhila .S</h5>
@@ -508,7 +524,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/pavan_kumar.png" alt="Dr. PJR Pavan Kumar" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/pavan_kumar.png" alt="Dr. PJR Pavan Kumar" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. PJR Pavan Kumar</h5>
@@ -524,13 +540,13 @@
             </div>
 
             <!-- Doctor Card 11 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr.Vijay Babu","specialty":"Consultant Physician Diabetologist","qual":"M.B.B.S., MD (General Medicine)","exp":"10+ Years Exp.","bio":"Compassionate Diabetologist with focus on diabetes management and patient care.","img":"./assets/img/Vijay.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="medicine" data-doctor='{"name":"Dr.Vijay Babu","specialty":"Consultant Physician Diabetologist","qual":"M.B.B.S., MD (General Medicine)","exp":"10+ Years Exp.","bio":"Compassionate Diabetologist with focus on diabetes management and patient care.","img":"./assets/img/Vijay.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/Vijay.png" alt="Dr.Vijay Babu" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/Vijay.png" alt="Dr.Vijay Babu" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr.Vijay Babu</h5>
@@ -546,13 +562,13 @@
             </div>
 
             <!-- Doctor Card 12 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr.Sabbera","specialty":"Gynecologist & Gold Medalist","qual":"M.B.B.S., DGO, DNB.","exp":"12+ Years Exp.","bio":"Compassionate Gynecologist with focus on maternal care.","img":"./assets/img/Sabbera.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="gynecology" data-doctor='{"name":"Dr.Sabbera","specialty":"Gynecologist & Gold Medalist","qual":"M.B.B.S., DGO, DNB.","exp":"12+ Years Exp.","bio":"Compassionate Gynecologist with focus on maternal care.","img":"./assets/img/Sabbera.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/Sabbera.png" alt="Dr.Sabbera" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/Sabbera.png" alt="Dr.Sabbera" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr.Sabbera</h5>
@@ -568,13 +584,13 @@
             </div>
 
             <!-- Doctor Card 13 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. G. Praveennath","specialty":"Pulmonologist","qual":"M.B.B.S., DNB(NITRD, NEW DELHI).","exp":"11+ Years Exp.","bio":"Compassionate pulmonologist with focus on respiratory care and treatment.","img":"./assets/img/praveenath.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="pulmonology" data-doctor='{"name":"Dr. G. Praveennath","specialty":"Pulmonologist","qual":"M.B.B.S., DNB(NITRD, NEW DELHI).","exp":"11+ Years Exp.","bio":"Compassionate pulmonologist with focus on respiratory care and treatment.","img":"./assets/img/praveenath.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/praveenath.png" alt="Dr. G. Praveennath" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/praveenath.png" alt="Dr. G. Praveennath" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. G. Praveennath</h5>
@@ -590,13 +606,13 @@
             </div>
 
             <!-- Doctor Card 14 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. N. Sunil Kumar","specialty":"Consultant Radiologist","qual":"M.B.B.S., MD(Radiodiagnosis)","exp":"13+ Years Exp.","bio":"Compassionate radiologist with a focus on diagnostic imaging and patient care.","img":"./assets/img/sunilkumar.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="radiology" data-doctor='{"name":"Dr. N. Sunil Kumar","specialty":"Consultant Radiologist","qual":"M.B.B.S., MD(Radiodiagnosis)","exp":"13+ Years Exp.","bio":"Compassionate radiologist with a focus on diagnostic imaging and patient care.","img":"./assets/img/sunilkumar.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/sunilkumar.png" alt="Dr. N. Sunil Kumar" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/sunilkumar.png" alt="Dr. N. Sunil Kumar" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. N. Sunil Kumar</h5>
@@ -612,17 +628,17 @@
             </div>
 
             <!-- Doctor Card 15 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. Sridhar","specialty":"consultant children & Newborn specialist","qual":"M.B.B.S, DCH (Gold medalist)","exp":"12+ Years Exp.","bio":"consultant children & Newborn specialist All type of pediatric problems","img":"./assets/img/sridhar.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="pediatrics" data-doctor='{"name":"Dr. Sridhar","specialty":"consultant children & Newborn specialist","qual":"M.B.B.S, DCH (Gold medalist)","exp":"12+ Years Exp.","bio":"consultant children & Newborn specialist All type of pediatric problems","img":"./assets/img/sridhar.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/sridhar.png" alt="" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/sridhar.png" alt="Dr. Sridhar, children and newborn specialist" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Sridhar</h5>
-                        <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">consultant & Newborn specialist</p>
+                        <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Children and Newborn Specialist</p>
                         <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S, DCH (Gold medalist)</p>
                         <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 12+ Years Exp.</p>
                         <div class="mt-auto d-flex gap-2">
@@ -640,7 +656,7 @@
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/madhavreddy.png" alt="" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/madhavreddy.png" alt="Dr. Madhav Reddy, spine and orthopaedic surgeon" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Madhav Reddy</h5>
@@ -656,13 +672,13 @@
             </div>
 
             <!-- Doctor Card 17 -->
-            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. Bezwada satish","specialty":"Urologist","qual":"M.B.B.S., MS","exp":"12+ Years Exp.","bio":"compassionate Urologist","img":"./assets/img/bezawadasathish.png"}'>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="urology" data-doctor='{"name":"Dr. Bezwada satish","specialty":"Urologist","qual":"M.B.B.S., MS","exp":"12+ Years Exp.","bio":"compassionate Urologist","img":"./assets/img/bezawadasathish.png"}'>
                 <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                     <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
                         <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
                             <i class="bi bi-heart"></i>
                         </button>
-                        <img src="./assets/img/bezawadasathish.png" alt="" class="img-fluid doctors_section_card_img">
+                        <img loading="lazy" src="./assets/img/bezawadasathish.png" alt="Dr. Bezwada Satish, urologist" class="img-fluid doctors_section_card_img">
                     </div>
                     <div class="card-body d-flex flex-column p-3">
                         <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Bezwada satish</h5>
@@ -696,10 +712,10 @@
                 <div class="col-6 col-md-4 col-lg">
                     <div class="d-flex align-items-start justify-content-start justify-content-sm-center">
                         <div class="doctors_section_counter_icon me-2 me-sm-3">
-                            <img src="assets/img/Neuro_doctor.png" alt="Expert Doctors">
+                            <img loading="lazy" src="assets/img/Neuro_doctor.png" alt="Expert Doctors">
                         </div>
                         <div class="text-start">
-                            <h5 class="stats_number mb-0">120+</h5>
+                            <h5 class="stats_number mb-0">40+</h5>
                             <small class="stats_title text-black d-block">Expert Doctors</small>
                         </div>
                     </div>
@@ -709,7 +725,7 @@
                 <div class="col-6 col-md-4 col-lg">
                     <div class="d-flex align-items-start justify-content-start justify-content-sm-center">
                         <div class="doctors_section_counter_icon me-2 me-sm-3">
-                            <img src="assets/img/Department.png" alt="Specialities">
+                            <img loading="lazy" src="assets/img/Department.png" alt="Specialities">
                         </div>
                         <div class="text-start">
                             <h5 class="stats_number mb-0">25+</h5>
@@ -722,7 +738,7 @@
                 <div class="col-6 col-md-4 col-lg">
                     <div class="d-flex align-items-start justify-content-start justify-content-sm-center">
                         <div class="doctors_section_counter_icon me-2 me-sm-3">
-                            <img src="assets/img/happy-clients-01.png" alt="Happy Patients">
+                            <img loading="lazy" src="assets/img/happy-clients-01.png" alt="Happy Patients">
                         </div>
                         <div class="text-start">
                             <h5 class="stats_number mb-0">75,000+</h5>
@@ -735,7 +751,7 @@
                 <div class="col-6 col-md-4 col-lg">
                     <div class="d-flex align-items-start justify-content-start justify-content-sm-center">
                         <div class="doctors_section_counter_icon me-2 me-sm-3">
-                            <img src="assets/img/outpatient-consultations.png" alt="OP Consultations">
+                            <img loading="lazy" src="assets/img/outpatient-consultations.png" alt="OP Consultations">
                         </div>
                         <div class="text-start">
                             <h5 class="stats_number mb-0">2,50,000+</h5>
@@ -748,7 +764,7 @@
                 <div class="col-12 col-md-4 col-lg">
                     <div class="d-flex align-items-start justify-content-center">
                         <div class="doctors_section_counter_icon me-2 me-sm-3">
-                            <img src="assets/img/Surgical-weapons.png" alt="Successful Surgeries">
+                            <img loading="lazy" src="assets/img/Surgical-weapons.png" alt="Successful Surgeries">
                         </div>
                         <div class="text-start">
                             <h5 class="stats_number mb-0">15,000+</h5>
@@ -767,21 +783,21 @@
         <div class="row g-4 text-center">
             <div class="col-6 col-md-4 col-lg-2">
                 <div class="doctors_section_feature_card p-3 h-100 rounded bg-white shadow-sm border">
-                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img src="assets/img/Neuro_doctor.png" alt="Expert Doctors"></div>
+                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img loading="lazy" src="assets/img/Neuro_doctor.png" alt="Expert Doctors"></div>
                     <h6 class="fw-bold mb-1">Expert Doctors</h6>
                     <small class="text-black d-block">Trained in top institutes across India and abroad</small>
                 </div>
             </div>
             <div class="col-6 col-md-4 col-lg-2">
                 <div class="doctors_section_feature_card p-3 h-100 rounded bg-white shadow-sm border">
-                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img src="assets/img/Experience.png" alt="Expert Doctors"></div>
+                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img loading="lazy" src="assets/img/Experience.png" alt="Expert Doctors"></div>
                     <h6 class="fw-bold mb-1">Experience</h6>
                     <small class="text-black d-block">Years of hands-on experience in specialized care</small>
                 </div>
             </div>
             <div class="col-6 col-md-4 col-lg-2">
                 <div class="doctors_section_feature_card p-3 h-100 rounded bg-white shadow-sm border">
-                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img src="assets/img/patient-sevices.png" alt="Expert Doctors"></div>
+                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img loading="lazy" src="assets/img/patient-sevices.png" alt="Expert Doctors"></div>
                     <h6 class="fw-bold mb-1">Specialised Services</h6>
                     <small class="text-black d-block">Best services with personalized treatment</small>
                 </div>
@@ -795,7 +811,7 @@
             </div>
             <div class="col-6 col-md-4 col-lg-2">
                 <div class="doctors_section_feature_card p-3 h-100 rounded bg-white shadow-sm border">
-                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img src="assets/img/Department.png" alt="Expert Doctors"></div>
+                    <div class="doctors_section_feature_icon mb-2 text-primary fs-2"><img loading="lazy" src="assets/img/Department.png" alt="Expert Doctors"></div>
                     <h6 class="fw-bold mb-1">Departments</h6>
                     <small class="text-black d-block">Fully equipped medical and surgical departments</small>
                 </div>

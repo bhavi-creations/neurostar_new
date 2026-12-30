@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Plastic &amp; Cosmetic Surgery
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Plastic &amp; Cosmetic Surgery
         </nav>
-        <h1 class="ns-hero-title">Plastic &amp; Cosmetic Surgery</h1>
+        <h1 class="ns-hero-title">Plastic and Cosmetic Surgery in Kakinada</h1>
         <p class="ns-hero-subtitle">Advanced aesthetic enhancements, body contouring, and precision reconstructive surgical care</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our plastic surgery department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Plastic & Cosmetic Surgery Department offers a comprehensive spectrum of aesthetic and reconstructive procedures designed to refine appearance, restore physical function, and enhance personal confidence. Led by board-certified plastic and reconstructive surgeons, we blend refined artistic principles with cutting-edge medical science to deliver natural-looking, balanced outcomes in a discrete, safe, and supportive clinical environment.
+              Plastic surgery repairs skin and tissue after burns, accidents, cancer surgery or birth defects. Cosmetic surgery changes the look of a feature, such as the nose, eyelids, breasts or abdomen. Both are done here. At the first visit the surgeon examines you and explains what can and cannot be achieved, the scars, the risks and the recovery time, so that you can decide without hurry.
             </p>
             <div class="collapse" id="morePlasticContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -175,8 +175,7 @@
           </div>
           <div class="ns-dept-tags">
             <a href="maxillo-facial-surgery.php" class="ns-dept-tag">Maxillofacial Surgery</a>
-            <a href="plastic-cosmetic-surgery.php" class="ns-dept-tag">Plastic &amp; Cosmetic Surgery</a>
-            <a href="neuro-rehabilitation.php" class="ns-dept-tag">General &amp; Surgical Oncology</a>
+            <a href="general-and-laproscopic-surgery.php" class="ns-dept-tag">General Surgery</a>
             <a href="accidents-and-trauma-care.php" class="ns-dept-tag">Emergency &amp; Trauma Care</a>
           </div>
         </div>
@@ -192,8 +191,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

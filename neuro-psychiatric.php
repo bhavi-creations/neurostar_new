@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Neuro-Psychiatry
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Neuro-Psychiatry
         </nav>
-        <h1 class="ns-hero-title">Neuro-Psychiatry &amp; Mental Health</h1>
+        <h1 class="ns-hero-title">Neuro-Psychiatry and Mental Health Care in Kakinada</h1>
         <p class="ns-hero-subtitle">Comprehensive care for complex brain-behavior disorders and mental health conditions</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our neuro-psychiatry department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Neuro-Psychiatry department bridges the gap between neurology and psychiatry to treat disorders at the intersection of brain function, behavior, and emotional well-being. Led by expert neuropsychiatrists, clinical psychologists, and behavioral therapists, we deliver compassionate, evidence-based care tailored to address complex mental health conditions originating from underlying neurological dysfunctions.
+              This department treats mental health problems, and behaviour changes linked to brain conditions. People visit for anxiety, depression, poor sleep, panic attacks, memory problems, and changes in mood or behaviour after a stroke or head injury or with epilepsy. Treatment may be counselling, medicines or both. You can come alone or with someone you trust.
             </p>
             <div class="collapse" id="moreNeuroPsychContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -192,8 +192,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

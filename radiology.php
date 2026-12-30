@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Radiology &amp; Imaging
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Radiology &amp; Imaging
         </nav>
-        <h1 class="ns-hero-title">Radiology &amp; Advanced Imaging</h1>
+        <h1 class="ns-hero-title">Radiology and Scans in Kakinada</h1>
         <p class="ns-hero-subtitle">High-precision diagnostic imaging, non-invasive screening, and image-guided procedures</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our radiology department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Radiology & Imaging Department serves as the backbone of precise medical diagnosis and treatment planning. Equipped with next-generation imaging technology and operated by experienced radiologists and sub-specialists, we provide round-the-clock diagnostic clarity across a wide spectrum of health conditions with minimal patient discomfort and low radiation exposure.
+              The radiology department does the scans and X-rays that help your doctor find the cause of a problem. X-ray, ultrasound and CT scan are available, including for emergency patients. Bring your doctor’s prescription and any old scan reports, because comparing them often helps. Tell the staff before the scan if you are pregnant, have kidney disease, or have had an allergy to contrast dye.
             </p>
             <div class="collapse" id="moreRadiologyContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">Scans and tests</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,13 +118,13 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
-              <span>Pinpoint diagnostic accuracy aiding timely and precise medical intervention</span>
+              <span>Clear reports that help your doctor choose the treatment</span>
             </li>
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -192,8 +192,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Gynecology
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Gynecology
         </nav>
-        <h1 class="ns-hero-title">Gynecology &amp; Women's Health</h1>
+        <h1 class="ns-hero-title">Gynecology and Women’s Health in Kakinada</h1>
         <p class="ns-hero-subtitle">Comprehensive medical and surgical care for women at every stage of life</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our gynecology department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Gynecology department is dedicated to providing compassionate, confidential, and comprehensive healthcare tailored specifically to women. Led by experienced gynecologists and laparoscopic surgeons, we treat a broad spectrum of health conditions—ranging from routine preventive screenings and hormonal evaluations to advanced minimally invasive surgical procedures.
+              The gynecology department treats women’s health problems from the teenage years to after menopause. Irregular or heavy periods, PCOS, fibroids, ovarian cysts, white discharge, pelvic pain and questions about pregnancy are common reasons to visit. Most problems are first treated with medicines. If surgery is advised, ask us whether a keyhole operation is possible in your case.
             </p>
             <div class="collapse" id="moreGynContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -174,10 +174,9 @@
             <h2 class="ns-card-title">Related Departments</h2>
           </div>
           <div class="ns-dept-tags">
-            <a href="pediatrics.php" class="ns-dept-tag">Obstetrics &amp; Maternity</a>
+            <a href="pediatrics.php" class="ns-dept-tag">Pediatrics &amp; Newborn Care</a>
             <a href="radiology.php" class="ns-dept-tag">Radiology &amp; Ultrasound Imaging</a>
             <a href="general-and-laproscopic-surgery.php" class="ns-dept-tag">General Surgery</a>
-            <a href="gynecology.php" class="ns-dept-tag">Gynecology</a>
           </div>
         </div>
 
@@ -192,8 +191,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

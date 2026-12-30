@@ -1,15 +1,3 @@
-<!DOCTYPE html>
-<html lang="te">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neurostar Multispeciality Hospital - Responsive Slider</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
-    <!-- FontAwesome for Icons (Optional/Useful) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
     <style>
         .btn-appointment {
             border: 2px solid #ffffff;
@@ -87,9 +75,6 @@
             opacity: 1;
         }
     </style>
-</head>
-
-<body>
 
 
 
@@ -110,7 +95,7 @@
             <!-- Carousel Images -->
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="./assets/img/all-equipment.png" alt="Hospital Banner 1">
+                    <img src="./assets/img/all-equipment.png" alt="Equipment at Neurostar Hospital, Kakinada" width="1600" height="500" fetchpriority="high">
                 </div>
                 <!-- <div class="carousel-item">
                     <img src="./assets/img/111_11.png" alt="Doctors Team">
@@ -124,27 +109,27 @@
 
                 <!-- new -->
                 <div class="carousel-item">
-                    <img src="./assets/img/cath-lab.png" alt="Doctors Team">
+                    <img src="./assets/img/cath-lab.png" alt="Cath lab for angiogram and angioplasty" width="1600" height="500" loading="lazy">
                 </div>
 
                 <div class="carousel-item">
-                    <img src="./assets/img/CT scan.png" alt="Doctors Team">
+                    <img src="./assets/img/CT scan.png" alt="CT scan room" width="1600" height="500" loading="lazy">
                 </div>
 
 
                 <div class="carousel-item">
-                    <img src="./assets/img/Neuro Micro scope.png" alt="Doctors Team">
+                    <img src="./assets/img/Neuro Micro scope.png" alt="Microscope used in brain and spine surgery" width="1600" height="500" loading="lazy">
                 </div>
 
                 <div class="carousel-item">
-                    <img src="./assets/img/Neuro Navigation.png" alt="Doctors Team">
+                    <img src="./assets/img/Neuro Navigation.png" alt="Neuro navigation system for brain surgery" width="1600" height="500" loading="lazy">
                 </div>
 
                 <div class="carousel-item">
-                    <img src="./assets/img/mri.png" alt="Doctors Team">
+                    <img src="./assets/img/mri.png" alt="MRI scan room" width="1600" height="500" loading="lazy">
                 </div>
                 <div class="carousel-item">
-                    <img src="./assets/img/varicose laser.png" alt="Doctors Team">
+                    <img src="./assets/img/varicose laser.png" alt="Laser treatment for varicose veins" width="1856" height="576" loading="lazy">
                 </div>
                 <!-- <div class="carousel-item">
                     <img src="./assets/img/" alt="Doctors Team">
@@ -168,6 +153,3 @@
 
 
 
-</body>
-
-</html>

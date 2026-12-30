@@ -14,11 +14,11 @@
 
                 <!-- Breadcrumb Navigation -->
                 <div class="breadcrumb-nav">
-                    <a href="#">Home</a> <i class="fa-solid fa-chevron-right mx-1 fs-10"></i> <span>Specialities</span>
+                    <a href="/">Home</a> <i class="fa-solid fa-chevron-right mx-1 fs-10"></i> <span>Specialities</span>
                 </div>
 
                 <!-- Main Titles -->
-                <h1 class="main-title">Our Specialities</h1>
+                <h1 class="main-title">Departments at Neurostar Hospital, Kakinada</h1>
                 <h4 class="sub-tagline">Comprehensive Care. Every Step of the Way.</h4>
 
                 <!-- Description -->
@@ -46,7 +46,7 @@
                             <div class="stat-item">
                                 <i class="fa-solid fa-user-doctor stat-icon"></i>
                                 <div>
-                                    <div class="stat-number">120+</div>
+                                    <div class="stat-number">40+</div>
                                     <div class="stat-label">Expert Doctors</div>
                                 </div>
                             </div>
@@ -163,7 +163,7 @@
 
             <!-- 17. Cardiology -->
 
-            <div class="col-12 col-sm-6 col-md-4 col-lg-3 department-item" data-category="medical">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 department-item" data-category="cardiac">
                 <div class="speciality-card">
                     <div class="card-icon-box" style="background-color: #fee2e2; color: #dc2626;">
                         <!-- <i class="fa-solid fa-heart-pulse"></i> -->
@@ -204,7 +204,7 @@
                     <div class="card-icon-box" style="background-color: #fefce8; color: #ca8a04;">
                         <i class="fa-solid fa-face-smile"></i>
                     </div>
-                    <h5 class="card-title">Maxillo facial Surgery</h5>
+                    <h5 class="card-title">Maxillofacial Surgery</h5>
                     <p class="card-desc">Surgical management of facial trauma, jaw deformities, oral pathology and reconstructive procedures.</p>
                     <a href="maxillo-facial-surgery.php" class="card-view-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
@@ -355,7 +355,7 @@
                     <div class="card-icon-box" style="background-color: #e0f2fe; color: #2563eb;">
                         <i class="fa-solid fa-scissors"></i>
                     </div>
-                    <h5 class="card-title">General & Laproscopic Surgery</h5>
+                    <h5 class="card-title">General & Laparoscopic Surgery</h5>
                     <p class="card-desc">Minimally invasive and open surgical procedures for abdominal, hernia, gallbladder and soft tissue conditions.</p>
                     <a href="general-and-laproscopic-surgery.php" class="card-view-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
@@ -390,9 +390,6 @@
                 <div class="col-12 col-lg-4">
                     <div class="infra-img-box">
                         <img src="./assets/img/index-hospital-1.png" alt="Operation Theatre">
-                        <a href="#" class="play-btn-overlay" title="Watch Video">
-                            <i class="fa-solid fa-play"></i>
-                        </a>
                     </div>
                 </div>
 
@@ -401,7 +398,7 @@
                     <div class="badge-sub-title">ADVANCED CARE</div>
                     <h3 class="infra-title">State-of-the-Art Infrastructure</h3>
                     <p class="infra-desc">
-                        NEUROSTAR Hospital is Equipped with the latest advancements in medical technology and supported by state-of-the-art diagnostic and surgical facilities, we are committed to ensuring not only prompt and effective recovery but also a compassionate and patient-centered approach. "
+                        NEUROSTAR Hospital is Equipped with the latest advancements in medical technology and supported by state-of-the-art diagnostic and surgical facilities, we are committed to ensuring not only prompt and effective recovery but also a compassionate and patient-centered approach.
                     </p>
 
                     <!-- 2-Column Features Grid -->
@@ -503,11 +500,7 @@
         </a>
     </div> -->
 
-<!-- Bootstrap 5 JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- Bootstrap 5 JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <!-- Filter JS Script -->
 <script>
@@ -561,8 +554,6 @@
         }
     });
 </script>
-<!-- Bootstrap 5 JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 
 

@@ -13,13 +13,13 @@
 
                     <!-- Breadcrumb Navigation -->
                     <div class="breadcrumb-nav">
-                        <a href="#">Home</a> <i class="fa-solid fa-chevron-right mx-1 fs-10"></i> <span>About Us</span>
+                        <a href="/">Home</a> <i class="fa-solid fa-chevron-right mx-1 fs-10"></i> <span>About Us</span>
                     </div>
 
                     <!-- Main Title -->
                     <h1 class="main-title">
                         About Neurostar
-                        <span>Multispeciality Hospital</span>
+                        <span>Multi Speciality Hospital</span>
                     </h1>
 
                     <div class="title-line"></div>
@@ -54,7 +54,7 @@
                              <i class="fa-solid fa-circle-check feature-icon"></i>
                             <div>
                                 <h6 class="feature-title">Safety & Quality</h6>
-                                <p class="feature-sub">International Standards</p>
+                                <p class="feature-sub">For every patient</p>
                             </div>
                         </div>
 
@@ -65,7 +65,7 @@
                             <i class="fa-solid fa-hand-holding-heart feature-icon"></i>
                             <div>
                                 <h6 class="feature-title">Trusted Care</h6>
-                                <p class="feature-sub">Since 2004</p>
+                                <p class="feature-sub">Since 2018</p>
                             </div>
                         </div>
 
@@ -98,8 +98,8 @@
                 <div class="col-6 col-md-4 col-lg-2 stat-border-end">
                     <div class="stat-box">
                         <div class="stat-box-icon"><i class="fa-solid fa-award"></i></div>
-                        <div class="stat-box-number">20+</div>
-                        <p class="stat-box-label">Years of Excellence</p>
+                        <div class="stat-box-number">2018</div>
+                        <p class="stat-box-label">Serving Kakinada Since</p>
                     </div>
                 </div>
 
@@ -107,7 +107,7 @@
                 <div class="col-6 col-md-4 col-lg-2 stat-border-end">
                     <div class="stat-box">
                         <div class="stat-box-icon"><i class="fa-solid fa-user-doctor"></i></div>
-                        <div class="stat-box-number">120+</div>
+                        <div class="stat-box-number">40+</div>
                         <p class="stat-box-label">Expert Doctors</p>
                     </div>
                 </div>
@@ -187,7 +187,7 @@
                 <!-- 2. Featured Image (Center Column) -->
                 <div class="col-12 col-lg-4">
                     <div class="about-second-section-img-box d-flex justify-content-center">
-                        <img src="./assets/img/2.webp" alt="Carewell Doctor Patient Consultation" style="width: 300px; height: 400px;">
+                        <img src="./assets/img/2.webp" alt="Doctor speaking with a patient at Neurostar Hospital" style="width: 300px; height: 400px;">
                     </div>
                 </div>
 
@@ -208,8 +208,8 @@
                         <div class="about-second-section-icon-box">
                             <i class="fa-solid fa-award"></i>
                         </div>
-                        <div class="about-second-section-number">20+</div>
-                        <div class="about-second-section-label">Years of Excellence</div>
+                        <div class="about-second-section-number">2018</div>
+                        <div class="about-second-section-label">Serving Kakinada Since</div>
                     </div>
                 </div>
 
@@ -219,7 +219,7 @@
                         <div class="about-second-section-icon-box">
                             <i class="fa-solid fa-user-doctor"></i>
                         </div>
-                        <div class="about-second-section-number">120+</div>
+                        <div class="about-second-section-number">40+</div>
                         <div class="about-second-section-label">Expert Doctors</div>
                     </div>
                 </div>
@@ -230,8 +230,8 @@
                         <div class="about-second-section-icon-box">
                             <i class="fa-solid fa-hospital-user"></i>
                         </div>
-                        <div class="about-second-section-number">120+</div>
-                        <div class="about-second-section-label">Specialties</div>
+                        <div class="about-second-section-number">25+</div>
+                        <div class="about-second-section-label">Departments</div>
                     </div>
                 </div>
 
@@ -264,7 +264,7 @@
                             <i class="fa-solid fa-syringe"></i>
                         </div>
                         <div class="about-second-section-number">15,000+</div>
-                        <div class="about-second-section-label">Succesful Surgeries</div>
+                        <div class="about-second-section-label">Successful Surgeries</div>
                     </div>
                 </div>
 
@@ -407,7 +407,7 @@
                         </div>
                         <h4 class="about-fourth-section-card-title">Safe & Hygienic</h4>
                         <p class="about-fourth-section-card-desc">
-                            Strict infection control and international safety standards.
+                            Infection control and patient safety in every department.
                         </p>
                     </div>
                 </div>
@@ -553,7 +553,7 @@
                     <div class="about-sixth-section-card">
                         <div class="about-sixth-section-icon-wrapper">
                             <!-- <i class="fa-solid fa-shield-halved" style="color: #dc2626;"></i> -->
-                               <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" class="accred-img" alt="NABH Accredited" style="width: 50px; height: 50px;">
+                               <i class="bi bi-patch-check-fill" style="font-size:40px;color:#0a3d91"></i>
                         </div>
                         <h4 class="about-sixth-section-card-title">NABH Accredited</h4>
                         <p class="about-sixth-section-card-desc">
@@ -594,7 +594,7 @@
                         <div class="about-sixth-section-icon-wrapper">
                             <i class="fa-solid fa-award" style="color: #9333ea;"></i>
                         </div>
-                        <h4 class="about-sixth-section-card-title">Best Multispeciality Hospital Award</h4>
+                        <h4 class="about-sixth-section-card-title">Best Multi Speciality Hospital Award</h4>
                         <p class="about-sixth-section-card-desc">
                             Recognized for clinical excellence and service.
                         </p>
@@ -667,7 +667,7 @@
 
                             <!-- Emergency Care Card -->
                             <div class="col-12 col-sm-6">
-                                <a href="tel:+91 9121476777" class="about-seventh-section-cta-card emergency">
+                                <a href="tel:+919121476777" class="about-seventh-section-cta-card emergency">
                                     <div class="about-seventh-section-cta-icon">
                                         <i class="fa-solid fa-phone-volume"></i>
                                     </div>

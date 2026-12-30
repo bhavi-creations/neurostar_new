@@ -6,6 +6,7 @@ include './db.connection/db_connection.php';
 $blog_input = isset($_GET['id']) ? $_GET['id'] : '';
 
 if (empty($blog_input)) {
+    http_response_code(404);
     echo "<h1 style='color:gold; text-align:center; margin-top:50px;'>Invalid Blog Request</h1>";
     exit;
 }
@@ -16,7 +17,7 @@ $stmt = $conn->prepare("
         id, title, slug, main_content, full_content, 
         title_image, main_image, video, 
         telugu_title, telugu_main_content, telugu_full_content,
-        section1_image, service, hashtags, keypoints
+        section1_image, service, hashtags, keypoints, created_at
     FROM blogs 
     WHERE id = ? OR slug = ?
 ");
@@ -27,6 +28,7 @@ $result = $stmt->get_result();
 $blog = $result->fetch_assoc();
 
 if (!$blog) {
+    http_response_code(404);
     echo "<h1 style='color:gold; text-align:center; margin-top:50px;'>Blog Not Found!</h1>";
     exit;
 }
@@ -59,23 +61,17 @@ while ($row = $res->fetch_assoc()) {
 $count_stmt->close();
 ?>
 
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= strip_tags($title) ?></title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<?php
+// Values for seo_head.php (title, description, sharing tags and schema of this article)
+$seo_blog = [
+    'title' => html_entity_decode(strip_tags((string) $title), ENT_QUOTES, 'UTF-8'),
+    'desc'  => $main_content,
+    'image' => $main_image,
+    'date'  => $blog['created_at'],
+];
+?>
+<?php include 'header.php'; ?>
     <style>
-        body {
-            background-color: white ;
-            color: white;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            overflow-x: hidden;
-        }
-
         .fullblogs_section {
             background-color: white;
             padding-bottom: 50px;
@@ -168,11 +164,6 @@ $count_stmt->close();
             background-color: white !important;
         }
     </style>
-</head>
-
-<body>
-
-    <?php include 'header.php'; ?>
 
     <main class="fullblogs_section">
         <div class="container py-5">
@@ -193,7 +184,7 @@ $count_stmt->close();
                         <source src="./admin/uploads/videos/<?= $video ?>" type="video/mp4">
                     </video>
                 <?php elseif (!empty($main_image)): ?>
-                    <img src="./admin/uploads/photos/<?= $main_image ?>" class="shadow" style="max-height:500px; width:auto; border-radius: 15px;">
+                    <img src="./admin/uploads/photos/<?= $main_image ?>" alt="<?= htmlspecialchars($seo_blog['title'], ENT_QUOTES, 'UTF-8') ?>" class="shadow" style="max-height:500px; width:auto; border-radius: 15px;">
                 <?php endif; ?>
             </div>
 
@@ -201,18 +192,18 @@ $count_stmt->close();
                 <div class="col-lg-10">
                     <h1 class="blog-title text-center mb-4">
                         <span id="title-en"><?= $title ?></span>
-                        <span id="title-te" style="display:none;"><?= $telugu_title ?></span>
+                        <span id="title-te" lang="te" style="display:none;"><?= $telugu_title ?></span>
                     </h1>
 
                     <div class="content-wrapper">
                         <div class="main-content fs-5 mb-4">
                             <div id="main-en"><?= $main_content ?></div>
-                            <div id="main-te" style="display:none;"><?= $telugu_main_content ?></div>
+                            <div id="main-te" lang="te" style="display:none;"><?= $telugu_main_content ?></div>
                         </div>
 
                         <div class="full-content">
                             <div id="full-en"><?= $full_content ?></div>
-                            <div id="full-te" style="display:none;"><?= $telugu_full_content ?></div>
+                            <div id="full-te" lang="te" style="display:none;"><?= $telugu_full_content ?></div>
                         </div>
                     </div>
 
@@ -227,7 +218,7 @@ $count_stmt->close();
 
     <div class="fullblogs_section_1">
         <div class="container">
-            <h1 class="d-flex justify-content-center py-5 blogs_color">LATEST BLOGS</h1>
+            <h2 class="d-flex justify-content-center py-5 blogs_color">Latest articles</h2>
             <div class="swiper blog-swiper">
                 <div class="swiper-wrapper">
                     <?php
@@ -237,11 +228,12 @@ $count_stmt->close();
                         while ($row = $latest_res->fetch_assoc()) {
                             $sidebar_img = !empty($row['main_image']) ? "./admin/uploads/photos/{$row['main_image']}" : "default.png";
                             $sidebar_title = strlen($row['title']) > 50 ? substr(strip_tags($row['title']), 0, 50) . '...' : strip_tags($row['title']);
+                            $sidebar_alt = htmlspecialchars(html_entity_decode(strip_tags($row['title']), ENT_QUOTES, 'UTF-8'), ENT_QUOTES, 'UTF-8');
                             $blog_url = "fullblog.php?id=" . (!empty($row['slug']) ? $row['slug'] : $row['id']);
                             echo "
                             <div class='swiper-slide'>
                                 <div class='custom-card p-3 text-center'>
-                                    <img src='{$sidebar_img}' alt='Blog Image'>
+                                    <img src='{$sidebar_img}' alt='{$sidebar_alt}' loading='lazy'>
                                     <a href='{$blog_url}' class='blog-card-text d-block'>{$sidebar_title}</a>
                                 </div>
                             </div>";

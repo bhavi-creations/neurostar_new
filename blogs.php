@@ -71,13 +71,13 @@ include 'header.php';
 
                     <!-- Breadcrumb Navigation -->
                     <div class="contact-first-section-breadcrumb">
-                        <a href="Home.php">Home</a>
+                        <a href="/">Home</a>
                         <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
                         <span>Blogs</span>
                     </div>
 
                     <!-- Main Title & Description -->
-                    <h1 class="contact-first-section-title">Health Insights & Articles</h1>
+                    <h1 class="contact-first-section-title">Health Articles in English and Telugu</h1>
                     <p class="contact-first-section-desc">
                          Expert advice and tips to help you and your family live a healthier life.
                     </p>
@@ -88,8 +88,8 @@ include 'header.php';
                             <div class="blogs_section_stat_card d-flex align-items-center p-2 rounded border bg-white shadow-sm">
                                 <div class="blogs_section_stat_icon me-2 text-primary fs-3"><i class="bi bi-journal-text"></i></div>
                                 <div>
-                                    <h6 class="fw-bold mb-0">100+</h6>
-                                    <small class="text-muted" style="font-size: 11px;">Health Articles</small>
+                                    <h6 class="fw-bold mb-0">English and Telugu</h6>
+                                    <small class="text-muted" style="font-size: 11px;">Articles in both languages</small>
                                 </div>
                             </div>
                         </div>
@@ -97,8 +97,8 @@ include 'header.php';
                             <div class="blogs_section_stat_card d-flex align-items-center p-2 rounded border bg-white shadow-sm">
                                 <div class="blogs_section_stat_icon me-2 text-primary fs-3"><i class="bi bi-person-badge"></i></div>
                                 <div>
-                                    <h6 class="fw-bold mb-0">20+</h6>
-                                    <small class="text-muted" style="font-size: 11px;">Medical Experts</small>
+                                    <h6 class="fw-bold mb-0">Brain, heart, veins</h6>
+                                    <small class="text-muted" style="font-size: 11px;">Topics we write about</small>
                                 </div>
                             </div>
                         </div>
@@ -106,8 +106,8 @@ include 'header.php';
                             <div class="blogs_section_stat_card d-flex align-items-center p-2 rounded border bg-white shadow-sm">
                                 <div class="blogs_section_stat_icon me-2 text-primary fs-3"><i class="bi bi-people"></i></div>
                                 <div>
-                                    <h6 class="fw-bold mb-0">50,000+</h6>
-                                    <small class="text-muted" style="font-size: 11px;">Readers Every Month</small>
+                                    <h6 class="fw-bold mb-0">Free</h6>
+                                    <small class="text-muted" style="font-size: 11px;">To read and share</small>
                                 </div>
                             </div>
                         </div>
@@ -222,7 +222,7 @@ include 'header.php';
                             <div class="col-md-4 col-sm-6 col-12">
                                 <div class="blogs_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
                                     <a href="<?php echo $blogLink; ?>">
-                                        <img src="<?php echo $image; ?>" alt="<?php echo htmlspecialchars($blog['title']); ?>" class="card-img-top blogs_section_card_img">
+                                        <img loading="lazy" src="<?php echo $image; ?>" alt="<?php echo htmlspecialchars($blog['title']); ?>" class="card-img-top blogs_section_card_img">
                                     </a>
                                     <div class="card-body d-flex flex-column p-3">
                                         <div class="d-flex justify-content-between align-items-center mb-2">
@@ -238,9 +238,9 @@ include 'header.php';
                                         </a>
                                         <hr class="my-2">
                                         <div class="d-flex align-items-center">
-                                            <img src="assets/images/doc-thumb1.png" alt="Author" class="rounded-circle me-2" width="30" height="30">
+                                            <img loading="lazy" src="assets/img/Neuro_doctor.png" alt="Author" class="rounded-circle me-2" width="30" height="30">
                                             <div>
-                                                <h7 class="fw-bold d-block mb-0" style="font-size: 12px;">Neurostar Team</h7>
+                                                <div class="fw-bold d-block mb-0" style="font-size: 12px;">Neurostar Team</div>
                                                 <small class="text-muted" style="font-size: 10px;">Medical Editorial</small>
                                             </div>
                                         </div>
@@ -283,10 +283,10 @@ include 'header.php';
                             ?>
                             <div class="d-flex align-items-center gap-3">
                                 <a href="<?php echo $latestLink; ?>">
-                                    <img src="<?php echo $latestImage; ?>" alt="<?php echo htmlspecialchars($latest['title']); ?>" class="rounded-3 object-fit-cover" width="60" height="60">
+                                    <img loading="lazy" src="<?php echo $latestImage; ?>" alt="<?php echo htmlspecialchars($latest['title']); ?>" class="rounded-3 object-fit-cover" width="60" height="60">
                                 </a>
                                 <div>
-                                    <h7 class="fw-bold mb-1 d-block blogs_section_pop_title"><?php echo htmlspecialchars($latest['title']); ?></h7>
+                                    <div class="fw-bold mb-1 d-block blogs_section_pop_title"><?php echo htmlspecialchars($latest['title']); ?></div>
                                     <small class="text-muted" style="font-size: 11px;"><i class="bi bi-calendar3 me-1"></i><?php echo htmlspecialchars($latestDate); ?></small>
                                 </div>
                             </div>

@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Maxillofacial Surgery
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Maxillofacial Surgery
         </nav>
-        <h1 class="ns-hero-title"> Maxillo facial Surgery</h1>
+        <h1 class="ns-hero-title">Maxillofacial Surgery in Kakinada</h1>
         <p class="ns-hero-subtitle">Advanced surgical reconstruction for complex conditions of the face, jaw, mouth, and neck</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our maxillofacial surgery department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Maxillo facial Surgery Department specializes in diagnosing and surgically treating complex injuries, diseases, deformities, and defects involving both the functional and aesthetic aspects of the hard and soft tissues of the head, face, jaws, and neck. Led by highly experienced maxillofacial surgeons, our department combines surgical precision with artistic technique to restore vital facial function and appearance.
+              Maxillofacial surgery is the treatment of injuries and diseases of the face, jaws and mouth. Broken jaws and facial injuries from road accidents, jaw joint pain, impacted teeth, cysts and tumours of the jaw, and cleft lip or palate are treated here. When more than one area is injured, the operation is planned together with the dental, trauma and neurosurgery teams.
             </p>
             <div class="collapse" id="moreMaxillofacialContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -175,7 +175,7 @@
           </div>
           <div class="ns-dept-tags">
             <a href="accidents-and-trauma-care.php" class="ns-dept-tag">Emergency &amp; Trauma Care</a>
-            <a href="maxillo-facial-surgery.php" class="ns-dept-tag">Head/Neck Surgery</a>
+            <a href="dental.php" class="ns-dept-tag">Dental Care</a>
             <a href="neuro-surgery.php" class="ns-dept-tag">Neurosurgery</a>
             <a href="radiology.php" class="ns-dept-tag">Radiology &amp; Diagnostics</a>
           </div>
@@ -192,8 +192,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

@@ -6,24 +6,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Neurostar Hospital</title>
-
-  <!-- Bootstrap -->
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Bootstrap Icons -->
-
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-
-  <!-- FontAwesome for Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <?php include_once dirname($_SERVER['SCRIPT_FILENAME']) . '/seo_head.php'; ?>
 
   <!-- Google Fonts: Poppins -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
   <!-- CSS -->
   <!-- Swiper JS CSS CDN (For smooth 5-column auto-slider) -->
@@ -52,7 +40,7 @@
 
             <span><i class="bi bi-envelope-fill"></i> info@neurostarhospital.com</span>
 
-            <span class="ms-4"><i class="bi bi-telephone-fill"></i> +91 9121476777</span>
+            <span class="ms-4"><i class="bi bi-telephone-fill"></i> <a href="tel:+919121476777" style="color:inherit;text-decoration:none">+91 91214 76777</a></span>
 
 
           </div>
@@ -84,7 +72,7 @@
   <nav class="navbar navbar-expand-lg sticky-top index_section_navbar custom_navy_navbar shadow-sm">
     <div class="container-fluid px-lg-5">
 
-      <a class="navbar-brand fw-bold" href="#">
+      <a class="navbar-brand fw-bold" href="/">
         <img src="assets/img/111_11.png" alt="Neurostar Logo" >
       </a>
 
@@ -96,7 +84,7 @@
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
 
           <li class="nav-item">
-            <a class="nav-link active" href="Home.php">Home</a>
+            <a class="nav-link active" href="/">Home</a>
           </li>
 
           <li class="nav-item">
@@ -104,7 +92,7 @@
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="specilities.php">Specilities</a>
+            <a class="nav-link" href="specilities.php">Specialities</a>
           </li>
 
           <!-- Services Megamenu Dropdown -->

@@ -151,6 +151,7 @@
 </footer> -->
 
 
+<?php include_once dirname($_SERVER['SCRIPT_FILENAME']) . '/page_faqs.php'; ?>
 <footer class="neurostar-footer-section py-5 position-relative text-white">
   <div class="container py-3">
     <div class="row align-items-center text-center">
@@ -162,7 +163,7 @@
         <!-- Phone Number -->
         <div class="d-flex align-items-center justify-content-center mb-3">
           <i class="fa-solid fa-phone fs-4 me-2"></i>
-          <span class="fs-5 fw-semibold">: +91 9121476777</span>
+          <a href="tel:+919121476777" class="fs-5 fw-semibold text-white text-decoration-none">+91 91214 76777</a>
         </div>
         
         <!-- Email Box -->
@@ -187,8 +188,8 @@
       <!-- Center Column: Logo -->
                <!-- <img src="assets/img/111.png" alt="Neurostar Logo" > -->
 
-      <div class="col-lg-4 mb-4 mb-lg-0 d-flex justify-content-center" stylel>
-        <img src="assets/img/123345456.png" alt="BHAVI CREATIONS PVT LTD" class="img-fluid" style="max-width: 280px;">
+      <div class="col-lg-4 mb-4 mb-lg-0 d-flex justify-content-center">
+        <img src="assets/img/123345456.png" alt="Neurostar Multi Speciality Hospital logo" class="img-fluid" style="max-width: 280px;">
       </div>
 
       <!-- Right Column: Address -->
@@ -241,19 +242,10 @@
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-document.getElementById("index_section_scroll_top").addEventListener("click",function(e){
-    e.preventDefault();
-    window.scrollTo({
-        top:0,
-        behavior:"smooth"
-    });
-});
-</script>
 
 <!-- Floating Buttons -->
 <!-- WhatsApp -->
-<a href="https://wa.me/9121476777"
+<a href="https://wa.me/919121476777"
    target="_blank"
    class="index_section_whatsapp_float">
     <i class="bi bi-whatsapp"></i>
@@ -265,6 +257,15 @@ document.getElementById("index_section_scroll_top").addEventListener("click",fun
    id="index_section_scroll_top">
     <i class="bi bi-arrow-up"></i>
 </a>
+<script>
+document.getElementById("index_section_scroll_top").addEventListener("click",function(e){
+    e.preventDefault();
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+});
+</script>
 
    
 

@@ -1,0 +1,37 @@
+# ---- Neurostar SEO rules: start. Add these lines at the top of the .htaccess file. ----
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# One address only: www goes to non-www
+RewriteCond %{HTTP_HOST} ^www\.neurostarhospital\.com$ [NC]
+RewriteRule ^(.*)$ https://neurostarhospital.com/$1 [R=301,L]
+
+# Home page has one address: /
+RewriteCond %{HTTP_HOST} ^neurostarhospital\.com$ [NC]
+RewriteCond %{THE_REQUEST} \s/+(index|Home)\.php[\s?] [NC]
+RewriteRule ^ https://neurostarhospital.com/ [R=301,L]
+
+# Old and wrong addresses go to the right page
+RewriteCond %{HTTP_HOST} ^neurostarhospital\.com$ [NC]
+RewriteRule ^emergency\.php$ https://neurostarhospital.com/accidents-and-trauma-care.php [R=301,L,NC]
+RewriteCond %{HTTP_HOST} ^neurostarhospital\.com$ [NC]
+RewriteRule ^neuroradiology\.php$ https://neurostarhospital.com/radiology.php [R=301,L,NC]
+RewriteCond %{HTTP_HOST} ^neurostarhospital\.com$ [NC]
+RewriteRule ^vascular-surgery\.php$ https://neurostarhospital.com/Vascular-surgery.php [R=301,L]
+
+# Send the small WebP copy of a picture when optimize-images.php has made one
+RewriteCond %{DOCUMENT_ROOT}/$1.webp -f
+RewriteRule ^((?:assets|admin/uploads)/.+\.(?:png|jpe?g))$ /$1.webp [NC,L,T=image/webp]
+</IfModule>
+
+# Browsers keep pictures for one month, CSS and scripts for one week
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+# ---- Neurostar SEO rules: end ----

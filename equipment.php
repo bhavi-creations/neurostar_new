@@ -275,7 +275,7 @@
 
     <div class="container">
 
-        <h2 class="docHead">Top-Quality Machinery</h2>
+        <h1 class="docHead">Scans, Lab and Equipment</h1>
 
         <p class="docPara mb-5">
             Neurostar Hospital is equipped with top-quality machinery,

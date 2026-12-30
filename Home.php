@@ -95,9 +95,9 @@
 
         <!-- Title -->
         <h1 class="index-first-section-title">
-          Advanced Healthcare.<br>
-          Trusted Doctors.<br>
-          <span>Happy Patients.</span>
+          Neurostar Multi<br>
+          Speciality Hospital,<br>
+          <span>Kakinada</span>
         </h1>
 
         <!-- Subtitle -->
@@ -123,7 +123,7 @@
           </div>
           <div>
             <p class="index-first-section-emergency-label">24x7 Emergency Care</p>
-            <a href="tel:+91 9121476777" class="index-first-section-emergency-number">+91 9121476777</a>
+            <a href="tel:+919121476777" class="index-first-section-emergency-number">+91 9121476777</a>
             <p class="index-first-section-emergency-subtext">Your health is our priority, always.</p>
           </div>
         </div>
@@ -162,8 +162,8 @@
               <i class="fa-solid fa-star"></i>
             </div>
             <div>
-              <h3 class="index-first-section-stat-number">4.9/5</h3>
-              <p class="index-first-section-stat-text">Patient Rating</p>
+              <h3 class="index-first-section-stat-number">82</h3>
+              <p class="index-first-section-stat-text">Beds</p>
             </div>
           </div>
 
@@ -377,428 +377,7 @@
 
 
 
-<!-- 2. SEARCH & FILTER BAR -->
-<!-- <div class="container my-4">
-            <div class="doctors_section_filter_card p-3 p-md-4 rounded shadow-sm bg-white border">
-                <form class="row g-3 align-items-center" id="doctorFilterForm">
-                    <div class="col-lg-4 col-md-6">
-                        <div class="input-group">
-                            <span class="input-group-text bg-light border-end-0"><i class="bi bi-search"></i></span>
-                            <input type="text" id="doctorSearch" class="form-control bg-light border-start-0" placeholder="Search doctors by name, specialty...">
-                        </div>
-                    </div>
-                    <div class="col-lg-2 col-md-6 col-6">
-                        <select id="specialtyFilter" class="form-select bg-light">
 
-                            <option value="" selected>All Specialities</option>
-
-                            <option value="neuro">Neuro Surgery</option>
-
-                            <option value="oral">Oral & Maxillofacial Surgery</option>
-
-                            <option value="plastic">Plastic & Cosmetic Surgery</option>
-
-                            <option value="orthopedic">Orthopedics</option>
-
-                            <option value="ent">E.N.T</option>
-
-                            <option value="nephrology">Nephrology</option>
-
-                            <option value="critical">Critical Care & Anesthesia</option>
-
-                            <option value="psychiatry">Psychiatry</option>
-                        </select>
-                    </div>
-                    <div class="col-lg-2 col-md-6 col-6">
-                        <select id="qualificationFilter" class="form-select bg-light">
-                            <option selected>All Qualifications</option>
-                            <option>MD</option>
-                            <option>M.B.B.S.</option>
-                            <option>DM</option>
-                        </select>
-                    </div>
-                    <div class="col-lg-2 col-md-6 col-6">
-                        <select id="experienceFilter" class="form-select bg-light">
-                            <option selected>All Experience</option>
-                            <option>5+ Years</option>
-                            <option>10+ Years</option>
-                            <option>15+ Years</option>
-                        </select>
-                    </div>
-                    <div class="col-lg-2 col-md-6 col-6 d-flex gap-2">
-                        <button type="submit" class="btn btn-primary w-100">Search</button>
-                        <button type="reset" class="btn btn-outline-secondary text-nowrap"><i class="bi bi-arrow-counterclockwise"></i></button>
-                    </div>
-                </form>
-            </div>
-        </div>
-
-      
-        <div class="container py-3">
-            <div class="row g-4" id="doctorGrid">
-
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="neuro" data-doctor='{"name":"Dr. M. Ashok Kumar","specialty":"Brain &amp; Spine Surgeon","qual":"M.B.B.S., D.A., M.S. (Gen), M.Ch. (Neuro Surgery)","exp":"15+ Years Exp.","bio":"Expert neurosurgeon with 15+ years of experience in complex brain and spine procedures.","img":"./assets/img/ashokkumar.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/ashokkumar.png" alt="Dr. M. Ashok Kumar" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. M. Ashok Kumar</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Brain & Spine Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., D.A., M.S. (Gen)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.Ch. (Neuro Surgery)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 15+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="oral" data-doctor='{"name":"Dr. G.V.N.B.R. Sasthrulu","specialty":"Oral &amp; Maxillofacial Surgeon","qual":"B.D.S., M.D.S.(Implantologist)","exp":"12+ Years Exp.","bio":"Renowned oral surgeon specializing in implants and maxillofacial reconstruction.","img":"./assets/img/sasthrulu.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/sasthrulu.png" alt="Dr. G.V.N.B.R. Sasthrulu" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. G.V.N.B.R. Sasthrulu</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Oral & Maxillofacial Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>B.D.S.</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.D.S.(Implantologist)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 12+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="plastic" data-doctor='{"name":"Dr. Ratna Bhushan","specialty":"Plastic &amp; Cosmetic Surgeon","qual":"M.B.B.S., M.S., M.Ch.","exp":"14+ Years Exp.","bio":"Leading plastic surgeon with a focus on aesthetic and reconstructive surgery.","img":"./assets/img/ratnabushan.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/ratnabushan.png" alt="Dr. Ratna Bhushan" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Ratna Bhushan</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Plastic & Cosmetic Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., M.S.</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.Ch.</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 14+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="orthopedic" data-doctor='{"name":"Dr. Rama Krishna","specialty":"Consultant Orthopedic Surgeon","qual":"M.S.(Ortho), Joint Replacement Specialist","exp":"10+ Years Exp.","bio":"Expert in joint replacements and sports medicine.","img":"./assets/img/ramakrishna.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/ramakrishna.png" alt="Dr. Rama Krishna" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Rama Krishna</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Consultant Orthopedic Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i> M.S.(Ortho)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>Joint Replacement Specialist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 10+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="ent" data-doctor='{"name":"Dr.G.Laxman Prasad","specialty":"E.N.T Specialist","qual":"M.S.(E.N.T)","exp":"13+ Years Exp.","bio":"Specialist in ENT disorders with advanced surgical training.","img":"./assets/img/laxmanprasad.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/laxmanprasad.png" alt="Dr.G.Laxman Prasad" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr.G.Laxman Prasad</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">E.N.T Specialist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i> M.S.(E.N.T)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 13+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="nephrology" data-doctor='{"name":"Dr. Praveen Revu","specialty":"Nephrologist","qual":"MD (Gen medicine), DM (Nephrology)","exp":"9+ Years Exp.","bio":"Dedicated nephrologist with expertise in kidney disorders and dialysis.","img":"./assets/img/praveenrevu.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/praveenrevu.png" alt="Dr. Praveen Revu" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Praveen Revu</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Nephrologist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>MD (Gen medicine),DM (Nephrology)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 9+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="critical" data-doctor='{"name":"Dr. G. Dani","specialty":"Intensivist &amp; Anesthetist","qual":"M.B.B.S., D.A. (FIICM)","exp":"11+ Years Exp.","bio":"Critical care expert with experience in ICU management and anesthesia.","img":"./assets/img/dani.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/dani.png" alt="Dr. G. Dani" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. G. Dani</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Intensivist & Anesthetist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i> M.B.B.S., D.A. (FIICM)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 11+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="psychiatry" data-doctor='{"name":"Dr. Akhila .S","specialty":"Psychiatrist","qual":"MD (Psychiatrist)","exp":"8+ Years Exp.","bio":"Compassionate psychiatrist with focus on mental wellness and therapy.","img":"./assets/img/akhila.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/akhila.png" alt="Dr. Akhila .S" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Akhila .S</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Psychiatrist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>MD (Psychiatrist)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 8+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. Siva Sai Kumar Malla","specialty":"Gen Consultant Surgeon","qual":"M.B.B.S. (AMC Vizag), MS (Gen.Surgery, LHMC New Delhi)","exp":"11+ Years Exp.","bio":"Compassionate Gen Consultant Surgeon with focus on patient care.","img":"./assets/img/siva-sai-kumar.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/siva-sai-kumar.png" alt="Dr. Siva Sai Kumar Malla" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Siva Sai Kumar Malla</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Gen Consultant Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S. (AMC Vizag), MS (Gen.Surgery, LHMC New Delhi)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 11+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="neuro" data-doctor='{"name":"Dr. PJR Pavan Kumar","specialty":"Gen & Neuro Surgeon","qual":"M.B.B.S., M.S (GEN), M.Ch (NEURO SURGERY), Gold Medalist.","exp":"11+ Years Exp.","bio":"Compassionate Gen & Neuro Surgeon with focus on minimally invasive techniques.","img":"./assets/img/pavan_kumar.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/pavan_kumar.png" alt="Dr. PJR Pavan Kumar" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. PJR Pavan Kumar</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Gen & Neuro Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., M.S (GEN), M.Ch (NEURO SURGERY), Gold Medalist.</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 11+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr.Vijay Babu","specialty":"Consultant Physician Diabetologist","qual":"M.B.B.S., MD (General Medicine)","exp":"10+ Years Exp.","bio":"Compassionate Diabetologist with focus on diabetes management and patient care.","img":"./assets/img/Vijay.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/Vijay.png" alt="Dr.Vijay Babu" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr.Vijay Babu</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Consultant Physician Diabetologist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., MD (General Medicine)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 10+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr.Sabbera","specialty":"Gynecologist & Gold Medalist","qual":"M.B.B.S., DGO, DNB.","exp":"12+ Years Exp.","bio":"Compassionate Gynecologist with focus on maternal care.","img":"./assets/img/Sabbera.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/Sabbera.png" alt="Dr.Sabbera" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr.Sabbera</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Gynecologist & Gold Medalist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., DGO, DNB.</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 12+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. G. Praveennath","specialty":"Pulmonologist","qual":"M.B.B.S., DNB(NITRD, NEW DELHI).","exp":"11+ Years Exp.","bio":"Compassionate pulmonologist with focus on respiratory care and treatment.","img":"./assets/img/praveenath.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/praveenath.png" alt="Dr. G. Praveennath" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. G. Praveennath</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Pulmonologist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., DNB(NITRD, NEW DELHI).</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 11+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. N. Sunil Kumar","specialty":"Consultant Radiologist","qual":"M.B.B.S., MD(Radiodiagnosis)","exp":"13+ Years Exp.","bio":"Compassionate radiologist with a focus on diagnostic imaging and patient care.","img":"./assets/img/sunilkumar.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/sunilkumar.png" alt="Dr. N. Sunil Kumar" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. N. Sunil Kumar</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Consultant Radiologist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., MD(Radiodiagnosis)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 13+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. Sridhar","specialty":"consultant children & Newborn specialist","qual":"M.B.B.S, DCH (Gold medalist)","exp":"12+ Years Exp.","bio":"consultant children & Newborn specialist All type of pediatric problems","img":"./assets/img/sridhar.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/sridhar.png" alt="" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Sridhar</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">consultant & Newborn specialist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S, DCH (Gold medalist)</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 12+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-specialty-category="orthopedic" data-doctor='{"name":"Dr. Madhav Reddy","specialty":"Spine & Ortho Surgeon","qual":"M.B.B.S., MS (Ortho),DNB (ortho) FISS, FESS","exp":"13+ Years Exp.","bio":"compassionate Spine and endoscopic surgeon","img":"./assets/img/madhavreddy.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/madhavreddy.png" alt="" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Madhav Reddy</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Spine & Ortho Surgeon</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., MS, DNB (ortho) FISS, FESS</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 13+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-               
-                <div class="col-xl-3 col-lg-4 col-md-6 col-12" data-doctor='{"name":"Dr. Bezwada satish","specialty":"Urologist","qual":"M.B.B.S., MS","exp":"12+ Years Exp.","bio":"compassionate Urologist with a focus on patient care","img":"./assets/img/bezawadasathish.png"}'>
-                    <div class="doctors_section_card card h-100 border-0 shadow-sm rounded-3 overflow-hidden">
-                        <div class="doctors_section_card_img_wrapper position-relative text-center pt-3 bg-light">
-                            <button class="doctors_section_wishlist_btn position-absolute top-0 end-0 m-2 btn btn-sm btn-light rounded-circle shadow-sm">
-                                <i class="bi bi-heart"></i>
-                            </button>
-                            <img src="./assets/img/bezawadasathish.png" alt="" class="img-fluid doctors_section_card_img">
-                        </div>
-                        <div class="card-body d-flex flex-column p-3">
-                            <h5 class="doctors_section_card_title fw-bold mb-1">Dr. Bezwada satish</h5>
-                            <p class="doctors_section_card_specialty text-primary fw-semibold mb-2">Urologist</p>
-                            <p class="doctors_section_card_meta text-muted small mb-1"><i class="bi bi-mortarboard-fill me-1"></i>M.B.B.S., MS,</p>
-                            <p class="doctors_section_card_meta text-muted small mb-3"><i class="bi bi-briefcase-fill me-1"></i> 12+ Years Exp.</p>
-                            <div class="mt-auto d-flex gap-2">
-                                <a href="#" class="btn btn-outline-primary btn-sm w-50 view-profile-btn">View Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-           
-        </div> -->
 
 </div>
 
@@ -867,8 +446,8 @@
               <i class="fa-solid fa-award"></i>
             </div>
             <div>
-              <div class="stat-number">20+</div>
-              <p class="stat-label">Years of Excellence</p>
+              <div class="stat-number">2018</div>
+              <p class="stat-label">Serving Kakinada Since</p>
             </div>
           </div>
         </div>
@@ -880,8 +459,8 @@
               <i class="fa-solid fa-thumbs-up"></i>
             </div>
             <div>
-              <div class="stat-number">98%</div>
-              <p class="stat-label">Patient Satisfaction</p>
+              <div class="stat-number">24x7</div>
+              <p class="stat-label">Emergency Care</p>
             </div>
           </div>
         </div>
@@ -901,7 +480,7 @@
       <!-- Left Column: Hospital Image with Play Overlay -->
       <div class="col-lg-6">
         <div class="about-img-wrapper">
-          <img src="./assets/img/neurostar-hospital-new.png" alt="Neurostar Hospital Reception">
+          <img loading="lazy" src="./assets/img/neurostar-hospital-new.png" alt="Neurostar Hospital Reception">
           <!-- <a href="#" class="play-btn" title="Watch Video">
             <i class="fa-solid fa-play ps-1"></i>
           </a> -->
@@ -972,7 +551,7 @@
 <!-- ===================================================
          INDEX FIFTH SECTION
          =================================================== -->
-<section class="index-fifth-section d-block d-lg-none">
+<section class="index-fifth-section d-block d-xl-none">
   <div class="container">
 
     <!-- Section Header Bar -->
@@ -1018,7 +597,7 @@
           <a href="cardiology.php" class="dept-card">
             <div class="dept-icon bg-blue-light">
               <!-- <i class="fa-solid fa-bed-pulse"></i> -->
-              <img src="./assets/img/Cardiology.png" alt="cardiology" style="width: 40px;">
+              <img loading="lazy" src="./assets/img/Cardiology.png" alt="cardiology" style="width: 40px;">
             </div>
             <h6 class="dept-title">Cardiology</h6>
           </a>
@@ -1051,7 +630,7 @@
             <div class="dept-icon bg-orange-light">
               <i class="fa-solid fa-face-smile"></i>
             </div>
-            <h6 class="dept-title">Maxillo facial Surgery</h6>
+            <h6 class="dept-title">Maxillofacial Surgery</h6>
           </a>
         </div>
 
@@ -1147,7 +726,7 @@
               <i class="fa-solid fa-scalpel"></i>
               <i class="fa-solid fa-scissors"></i>
             </div>
-            <h6 class="dept-title">General & Laproscopic Surgery</h6>
+            <h6 class="dept-title">General & Laparoscopic Surgery</h6>
           </a>
         </div>
 
@@ -1161,13 +740,13 @@
           </a>
         </div>
 
-        <!-- 17. Physiotherapy -->
+        <!-- 17. Plastic & Cosmetic Surgery -->
         <div class="col-6 col-md-4 col-lg-2">
-          <a href="physiotherapy.php" class="dept-card">
+          <a href="plastic-cosmetic-surgery.php" class="dept-card">
             <div class="dept-icon bg-blue-light">
               <i class="fa-solid fa-person-walking"></i>
             </div>
-            <h6 class="dept-title">Physiotherapy</h6>
+            <h6 class="dept-title">Plastic & Cosmetic Surgery</h6>
           </a>
         </div>
 
@@ -1205,7 +784,7 @@
           <div class="hcs-service-card">
 
             <div class="hcs-icon-circle">
-              <img src="./assets/img/doctor-consultation.png" alt="" style="height:60px; width:60px">
+              <img loading="lazy" src="./assets/img/doctor-consultation.png" alt="" style="height:60px; width:60px">
             </div>
 
             <div class="hcs-service-title">
@@ -1237,7 +816,7 @@
 
       <!-- 3. Health Packages -->
       <div class="col-6 col-md-4 col-lg-2">
-        <a href="#" class="hcs-service-link">
+        <a href="appointment.php" class="hcs-service-link">
           <div class="hcs-service-card">
 
             <div class="hcs-icon-circle">
@@ -1259,7 +838,7 @@
           <div class="hcs-service-card">
 
             <div class="hcs-icon-circle">
-              <img src="./assets/img/laboratory-tests.png" alt="" style="height:60px; width:60px">
+              <img loading="lazy" src="./assets/img/laboratory-tests.png" alt="" style="height:60px; width:60px">
             </div>
 
             <div class="hcs-service-title">
@@ -1277,7 +856,7 @@
           <div class="hcs-service-card">
 
             <div class="hcs-icon-circle  text-primary">
-              <img src="./assets/img/Radiology.png" alt="" style="height:60px; width:60px">
+              <img loading="lazy" src="./assets/img/Radiology.png" alt="" style="height:60px; width:60px">
             </div>
 
             <div class="hcs-service-title">
@@ -1291,11 +870,11 @@
 
       <!-- 6. Pharmacy -->
       <div class="col-6 col-md-4 col-lg-2">
-        <a href="#" class="hcs-service-link">
+        <a href="equipment.php" class="hcs-service-link">
           <div class="hcs-service-card">
 
             <div class="hcs-icon-circle text-primary">
-              <img src="./assets/img/Pharmacy.png" alt="" style="height:60px; width:60px">
+              <img loading="lazy" src="./assets/img/Pharmacy.png" alt="" style="height:60px; width:60px">
             </div>
 
             <div class="hcs-service-title">
@@ -1313,298 +892,6 @@
 
 
 
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Services Section</title>
-
-  <!-- Bootstrap 5 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-  <style>
-    /* Main Section Class */
-    .index-new-service-section {
-      background-color: #f8f9fa;
-      padding: 40px 0 60px 0;
-      position: relative;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      overflow-x: hidden;
-    }
-
-    /* Top Left Floating Circle Badge */
-    .index-new-service-section .top-badge-container {
-      margin-left: 20px;
-      margin-bottom: 30px;
-    }
-
-    .index-new-service-section .circle-badge {
-      width: 170px;
-      height: 170px;
-      background-color: #eef7f9;
-      /* Light cyan/grey outer ring */
-      border-radius: 50%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      box-shadow: inset 0 0 0 10px #e2f2f5;
-    }
-
-    .index-new-service-section .badge-icon-box {
-      background-color: #2b6cb0;
-      /* Solid blue icon container */
-      color: #ffffff;
-      width: 60px;
-      height: 40px;
-      border-radius: 4px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      margin-bottom: 6px;
-    }
-
-    .index-new-service-section .circle-badge h4 {
-      font-size: 18px;
-      font-weight: 700;
-      color: #333333;
-      margin: 2px 0 6px 0;
-    }
-
-    .index-new-service-section .know-more-btn {
-      background-color: #f26a36;
-      /* Orange button */
-      color: #ffffff;
-      border: none;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 15px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      text-decoration: none;
-      transition: background 0.2s ease;
-    }
-
-    .index-new-service-section .know-more-btn:hover {
-      background-color: #d95523;
-      color: #fff;
-    }
-
-    /* Service Cards Grid */
-    .index-new-service-section .service-card {
-      text-align: center;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .index-new-service-section .card-img-wrapper {
-      width: 100%;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-      margin-bottom: 15px;
-      aspect-ratio: 4 / 3;
-    }
-
-    .index-new-service-section .card-img-wrapper img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.3s ease;
-    }
-
-    .index-new-service-section .service-card:hover .card-img-wrapper img {
-      transform: scale(1.04);
-    }
-
-    .index-new-service-section .service-icon {
-      font-size: 26px;
-      color: #17a2b8;
-      /* Cyan accent color */
-      margin-bottom: 8px;
-      display: block;
-    }
-
-    .index-new-service-section .service-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: #222222;
-      margin-bottom: 8px;
-    }
-
-    .index-new-service-section .service-desc {
-      font-size: 11.5px;
-      color: #666666;
-      line-height: 1.4;
-      margin: 0;
-      padding: 0 4px;
-    }
-
-    /* Fixed Right Sidebar Button (Book an Appointment) */
-    .index-new-service-section .appointment-tab {
-      position: fixed;
-      right: 0;
-      top: 35%;
-      transform: translateY(-50%);
-      background-color: #00a896;
-      color: #ffffff;
-      writing-mode: vertical-rl;
-      text-transform: capitalize;
-      padding: 15px 8px;
-      border-top-left-radius: 8px;
-      border-bottom-left-radius: 8px;
-      font-weight: 600;
-      font-size: 13px;
-      letter-spacing: 0.5px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      cursor: pointer;
-      z-index: 999;
-      box-shadow: -2px 4px 10px rgba(0, 0, 0, 0.15);
-      text-decoration: none;
-    }
-
-    .index-new-service-section .appointment-tab i {
-      writing-mode: horizontal-tb;
-      font-size: 16px;
-    }
-  </style>
-</head>
-
-<body>
-
-  <section class="index-new-service-section">
-
-    <!-- Right Sticky Appointment Tab -->
-    <!-- <a href="#" class="appointment-tab">
-            <i class="fa-solid fa-calendar-check"></i>
-            <span>Book an Appointment</span>
-        </a> -->
-
-    <div class="container-fluid px-lg-5">
-
-      <!-- Top Left Badge -->
-      <!-- <div class="top-badge-container">
-                <div class="circle-badge">
-                    <div class="badge-icon-box">
-                        <i class="fa-solid fa-hands-holding-child"></i>
-                    </div>
-                    <h4>Services</h4>
-                    <a href="#" class="know-more-btn">
-                        <i class="fa-regular fa-file-lines"></i> KNOW MORE
-                    </a>
-                </div>
-            </div> -->
-
-      <!-- 5 Column Grid Layout
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
-
-                Card 1: Radiology
-                <div class="col">
-                    <div class="service-card">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80"
-                                alt="Radiology">
-                        </div>
-                        <i class="fa-solid fa-x-ray service-icon"></i>
-                        <h5 class="service-title">Radiology</h5>
-                        <p class="service-desc">Radiology utilizes imaging technology for accurate disease diagnosis,
-                            guiding effective treatment plans for comprehensive patient care.</p>
-                    </div>
-                </div>
-
-                Card 2: Nuclear Medicine
-                <div class="col">
-                    <div class="service-card">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80"
-                                alt="Nuclear Medicine">
-                        </div>
-                        <i class="fa-solid fa-atom service-icon"></i>
-                        <h5 class="service-title">Nuclear Medicine</h5>
-                        <p class="service-desc">Nuclear Medicine uses radioactive materials for imaging, offering
-                            insights into organ function, aiding precise diagnostics and treatments.</p>
-                    </div>
-                </div>
-
-                Card 3: Biochemistry
-                <div class="col">
-                    <div class="service-card">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80"
-                                alt="Biochemistry">
-                        </div>
-                        <i class="fa-solid fa-vial-circle-check service-icon"></i>
-                        <h5 class="service-title">Biochemistry</h5>
-                        <p class="service-desc">Biochemistry studies living organisms' chemical processes, aiding
-                            diagnostics, disease understanding, and personalized treatments for holistic patient care.
-                        </p>
-                    </div>
-                </div>
-
-                Card 4: Microbiology
-                <div class="col">
-                    <div class="service-card">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1581093458791-9f3c3250a8b0?auto=format&fit=crop&w=600&q=80"
-                                alt="Microbiology">
-                        </div>
-                        <i class="fa-solid fa-microscope service-icon"></i>
-                        <h5 class="service-title">Microbiology</h5>
-                        <p class="service-desc">Microbiology studies microscopic organisms, crucial in diagnosing
-                            infections and guiding treatments for comprehensive patient care.</p>
-                    </div>
-                </div>
-
-                Card 5: Pathology
-                <div class="col">
-                    <div class="service-card">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80"
-                                alt="Pathology">
-                        </div>
-                        <i class="fa-solid fa-dna service-icon"></i>
-                        <h5 class="service-title">Pathology</h5>
-                        <p class="service-desc">Pathology diagnoses diseases through analyzing tissues, guiding
-                            treatment decisions for personalized and effective patient care.</p>
-                    </div>
-                </div>
-
-            </div> -->
-    </div>
-
-  </section>
-
-</body>
-
-</html>
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Centers of Excellence Section</title>
-
-  <!-- Bootstrap 5 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
   <style>
     /* Main Section Class */
@@ -1769,9 +1056,6 @@
       }
     }
   </style>
-</head>
-
-<body>
 
   <!-- ===================================================
          INDEX FIFTH SECTION
@@ -1821,7 +1105,7 @@
 
               <a href="plastic-cosmetic-surgery.php">
                 <div class="service-card">
-                  <img src="./assets/img/plastic-cosmetic-surgery.png" alt="" style="width: 40px;">
+                  <img loading="lazy" src="./assets/img/plastic-cosmetic-surgery.png" alt="" style="width: 40px;">
                   <span>Plastic and cosmetic surgery</span>
                 </div>
               </a>
@@ -1855,7 +1139,7 @@
             <div class="grid-col">
               <a href="cardiology.php">
                 <div class="service-card">
-                  <img src="./assets/img/Cardiology.png" alt="cardiology" style="width: 40px;">
+                  <img loading="lazy" src="./assets/img/Cardiology.png" alt="cardiology" style="width: 40px;">
                   <span>Cardiology</span>
                 </div>
               </a>
@@ -1931,7 +1215,7 @@
               <a href="maxillo-facial-surgery.php">
                 <div class="service-card">
                   <i class="fa-solid fa-face-smile"></i>
-                  <span>Maxillo facial Surgery</span>
+                  <span>Maxillofacial Surgery</span>
                 </div>
               </a>
 
@@ -1945,7 +1229,7 @@
               <a href="general-and-laproscopic-surgery.php">
                 <div class="service-card">
                   <i class="fa-solid fa-scissors"></i>
-                  <span>General & Laproscopic Surgery</span>
+                  <span>General & Laparoscopic Surgery</span>
                 </div>
               </a>
             </div>
@@ -1957,9 +1241,6 @@
     </div>
   </section>
 
-</body>
-
-</html>
 
 <!-- ===================================================
          INDEX SIXTH SECTION
@@ -2060,7 +1341,7 @@
         <div class="treatment-card">
           <div class="treatment-img-box">
             <!-- <img src="./assets/img/Neurology_index.png" alt="Neuro Surgery"> -->
-            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80"
+            <img loading="lazy" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80"
               alt="Radiology">
           </div>
           <div class="treatment-body">
@@ -2079,7 +1360,7 @@
       <div class="col-12 col-sm-6 col-lg-3">
         <div class="treatment-card">
           <div class="treatment-img-box">
-            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80"
+            <img loading="lazy" src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80"
               alt="Biochemistry">
           </div>
           <div class="treatment-body">
@@ -2098,7 +1379,7 @@
         <div class="treatment-card">
           <div class="treatment-img-box">
             <!-- <img src="./assets/img/accidents-trauma-care.png" alt="Accidents & Trauma Care"> -->
-            <img src="./assets/img/Microbiology.png" alt="">
+            <img loading="lazy" src="./assets/img/Microbiology.png" alt="Microbiology lab">
           </div>
           <div class="treatment-body">
             <h5 class="treatment-title">Microbiology</h5>
@@ -2131,7 +1412,7 @@
       <div class="col-12 col-sm-6 col-lg-3">
         <div class="treatment-card">
           <div class="treatment-img-box">
-            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80"
+            <img loading="lazy" src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80"
               alt="Pathology">
           </div>
           <div class="treatment-body">
@@ -2192,18 +1473,18 @@
 
         </div> -->
         <h6 class="section-title">Insurance Partners</h6>
-        <img src="./assets/img/Layer 3.png" alt="" class="img-fluid d-block d-md-none">
-        <img src="./assets/img/landscape.png" alt="" class="img-fluid  d-none d-md-block">
+        <img loading="lazy" src="./assets/img/Layer 3.png" alt="Insurance companies that work with Neurostar Hospital" class="img-fluid d-block d-md-none">
+        <img loading="lazy" src="./assets/img/landscape.png" alt="Insurance companies that work with Neurostar Hospital" class="img-fluid  d-none d-md-block">
 
       </div>
 
       <!-- Right Side: Accreditations -->
       <div class="col-12 col-lg-4 vertical-divider">
-        <h6 class="section-title">Accreditations</h6>
+        <h6 class="section-title">TPA Partners</h6>
 
         <div class="logo-grid d-flex justify-content-center align-items-center gap-4">
-          <img src="./assets/img/portrate.png"
-            alt="Accreditation"
+          <img loading="lazy" src="./assets/img/portrate.png"
+            alt="TPA companies that work with Neurostar Hospital"
             class="img-fluid"
             style="height: 500px;">
         </div>
@@ -2213,375 +1494,5 @@
   </div>
 </section>
 
-
-<script>
-  (function() {
-    const popup = document.getElementById('doctorPopup');
-    const popupInner = document.getElementById('popupInner');
-
-    // DOM elements inside popup
-    const docImg = document.getElementById('popupDocImg');
-    const docName = document.getElementById('popupDocName');
-    const docSpecialty = document.getElementById('popupDocSpecialty');
-    const docQual = document.getElementById('popupDocQual');
-    const docExp = document.getElementById('popupDocExp');
-    const docBio = document.getElementById('popupDocBio');
-
-    const closeBtn = document.getElementById('popupCloseBtn');
-    const prevBtn = document.getElementById('popupPrevBtn');
-    const nextBtn = document.getElementById('popupNextBtn');
-
-    // Get all doctor cards (with data-doctor attribute)
-    const cards = Array.from(document.querySelectorAll('[data-doctor]'));
-    let currentIndex = 0;
-
-    // Function to open popup with a given card index
-    function openPopup(index) {
-      if (index < 0 || index >= cards.length) return;
-      currentIndex = index;
-      const card = cards[currentIndex];
-      const data = card.dataset.doctor ? JSON.parse(card.dataset.doctor) : null;
-      if (!data) return;
-
-      // populate fields
-      docImg.src = data.img || 'https://via.placeholder.com/300';
-      docImg.alt = data.name || 'Doctor';
-      docName.textContent = data.name || 'Dr. Name';
-      docSpecialty.textContent = data.specialty || 'Specialist';
-      docQual.textContent = data.qual || 'Qualification';
-      docExp.textContent = data.exp || 'Experience';
-      docBio.textContent = data.bio || 'Dedicated specialist with a patient-first approach.';
-
-      // show popup
-      popup.classList.add('show');
-      document.body.style.overflow = 'hidden'; // prevent scroll
-    }
-
-    // Close popup
-    function closePopup() {
-      popup.classList.remove('show');
-      document.body.style.overflow = '';
-    }
-
-    // Navigation
-    function prevDoctor() {
-      if (cards.length === 0) return;
-      const newIndex = (currentIndex - 1 + cards.length) % cards.length;
-      openPopup(newIndex);
-    }
-
-    function nextDoctor() {
-      if (cards.length === 0) return;
-      const newIndex = (currentIndex + 1) % cards.length;
-      openPopup(newIndex);
-    }
-
-    // Event listeners for "View Profile" buttons
-    document.querySelectorAll('.view-profile-btn').forEach((btn, idx) => {
-      btn.addEventListener('click', function(e) {
-        e.preventDefault();
-        // find parent card
-        const card = this.closest('[data-doctor]');
-        if (!card) return;
-        const index = cards.indexOf(card);
-        if (index !== -1) {
-          openPopup(index);
-        }
-      });
-    });
-
-    // Close button
-    closeBtn.addEventListener('click', closePopup);
-
-    // Click outside popup (on backdrop) to close
-    popup.addEventListener('click', function(e) {
-      if (e.target === popup) {
-        closePopup();
-      }
-    });
-
-    // Keyboard events: ESC to close, arrows to navigate
-    document.addEventListener('keydown', function(e) {
-      if (!popup.classList.contains('show')) return;
-      if (e.key === 'Escape') {
-        closePopup();
-      } else if (e.key === 'ArrowLeft') {
-        e.preventDefault();
-        prevDoctor();
-      } else if (e.key === 'ArrowRight') {
-        e.preventDefault();
-        nextDoctor();
-      }
-    });
-
-    // Prev / Next buttons
-    prevBtn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      prevDoctor();
-    });
-    nextBtn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      nextDoctor();
-    });
-
-    // (Optional) if there are zero cards, hide arrows
-    if (cards.length <= 1) {
-      prevBtn.style.display = 'none';
-      nextBtn.style.display = 'none';
-    }
-  })();
-</script>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-
-    const filterForm = document.getElementById("doctorFilterForm");
-    const searchInput = document.getElementById("doctorSearch");
-    const specialtyFilter = document.getElementById("specialtyFilter");
-    const qualificationFilter = document.getElementById("qualificationFilter");
-    const experienceFilter = document.getElementById("experienceFilter");
-    const doctorGrid = document.getElementById("doctorGrid");
-
-    // Get all doctor cards
-    const doctorCards = Array.from(
-      doctorGrid.children
-    );
-
-    // Create "No doctors found" message
-    const noResultsMessage = document.createElement("div");
-
-    noResultsMessage.className = "col-12 text-center py-5";
-    noResultsMessage.innerHTML = `
-        <div class="py-4">
-            <i class="bi bi-person-x fs-1 text-muted"></i>
-            <h5 class="mt-3 text-muted">No doctors found</h5>
-            <p class="text-muted mb-0">
-                Try a different name, specialty, qualification or experience.
-            </p>
-        </div>
-    `;
-
-    function filterDoctors() {
-
-      // Get search value
-      const searchValue = searchInput.value
-        .trim()
-        .toLowerCase();
-
-      // Get selected filters
-      const specialtyValue = specialtyFilter.value
-        .trim()
-        .toLowerCase();
-
-      const qualificationValue = qualificationFilter.value
-        .trim()
-        .toLowerCase();
-
-      const experienceValue = experienceFilter.value
-        .trim()
-        .toLowerCase();
-
-      let visibleDoctors = 0;
-
-      doctorCards.forEach(function(card) {
-
-        const doctorDataString = card.getAttribute("data-doctor");
-
-        if (!doctorDataString) {
-          return;
-        }
-
-        let doctor;
-
-        try {
-          doctor = JSON.parse(doctorDataString);
-        } catch (error) {
-          console.error("Invalid doctor data:", error);
-          return;
-        }
-
-        // Doctor information
-        const name = (doctor.name || "").toLowerCase();
-        const specialty = (doctor.specialty || "").toLowerCase();
-        const qualification = (doctor.qual || "").toLowerCase();
-        const experience = (doctor.exp || "").toLowerCase();
-        const bio = (doctor.bio || "").toLowerCase();
-
-        /*
-         * SEARCH
-         *
-         * Search works across:
-         * - Doctor name
-         * - Specialty
-         * - Qualification
-         * - Experience
-         * - Bio
-         */
-        const searchMatch =
-          searchValue === "" ||
-          name.includes(searchValue) ||
-          specialty.includes(searchValue) ||
-          qualification.includes(searchValue) ||
-          experience.includes(searchValue) ||
-          bio.includes(searchValue);
-
-        /*
-         * SPECIALTY FILTER
-         */
-        const doctorSpecialtyCategory =
-          (card.getAttribute("data-specialty-category") || "")
-          .toLowerCase();
-
-        const specialtyMatch =
-          specialtyValue === "" ||
-          specialtyValue === "all specialities" ||
-          doctorSpecialtyCategory === specialtyValue;
-
-        /*
-         * QUALIFICATION FILTER
-         */
-        const qualificationMatch =
-          qualificationValue === "" ||
-          qualificationValue === "all qualifications" ||
-          qualification.includes(qualificationValue);
-
-        /*
-         * EXPERIENCE FILTER
-         */
-        let experienceMatch = true;
-
-        if (
-          experienceValue !== "" &&
-          experienceValue !== "all experience"
-        ) {
-
-          const doctorExperience =
-            parseInt(experience.match(/\d+/)?.[0] || "0");
-
-          const selectedExperience =
-            parseInt(experienceValue.match(/\d+/)?.[0] || "0");
-
-          experienceMatch =
-            doctorExperience >= selectedExperience;
-        }
-
-        /*
-         * FINAL RESULT
-         *
-         * All selected conditions must match.
-         */
-        const shouldShow =
-          searchMatch &&
-          specialtyMatch &&
-          qualificationMatch &&
-          experienceMatch;
-
-        if (shouldShow) {
-          card.style.display = "";
-          visibleDoctors++;
-        } else {
-          card.style.display = "none";
-        }
-
-      });
-
-      // Show / hide no-result message
-      if (visibleDoctors === 0) {
-
-        if (!doctorGrid.contains(noResultsMessage)) {
-          doctorGrid.appendChild(noResultsMessage);
-        }
-
-      } else {
-
-        if (doctorGrid.contains(noResultsMessage)) {
-          noResultsMessage.remove();
-        }
-      }
-    }
-
-
-    /*
-     * SEARCH BUTTON
-     */
-    filterForm.addEventListener("submit", function(event) {
-
-      event.preventDefault();
-
-      filterDoctors();
-
-    });
-
-
-    /*
-     * LIVE SEARCH
-     *
-     * This makes results appear while typing.
-     *
-     * Example:
-     * "D" → matching doctors
-     * "Dr." → matching doctors
-     * "Dr. M" → Ashok
-     * "Ashok" → Ashok
-     */
-    searchInput.addEventListener("input", function() {
-
-      filterDoctors();
-
-    });
-
-
-    /*
-     * SPECIALTY FILTER
-     */
-    specialtyFilter.addEventListener("change", function() {
-
-      filterDoctors();
-
-    });
-
-
-    /*
-     * QUALIFICATION FILTER
-     */
-    qualificationFilter.addEventListener("change", function() {
-
-      filterDoctors();
-
-    });
-
-
-    /*
-     * EXPERIENCE FILTER
-     */
-    experienceFilter.addEventListener("change", function() {
-
-      filterDoctors();
-
-    });
-
-
-    /*
-     * RESET BUTTON
-     */
-    filterForm.addEventListener("reset", function() {
-
-      // Wait until browser resets the form values
-      setTimeout(function() {
-
-        doctorCards.forEach(function(card) {
-          card.style.display = "";
-        });
-
-        if (doctorGrid.contains(noResultsMessage)) {
-          noResultsMessage.remove();
-        }
-
-      }, 0);
-
-    });
-
-  });
-</script>
 
 <?php include 'footer.php'; ?>

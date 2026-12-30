@@ -14,13 +14,13 @@
 
                     <!-- Breadcrumb Navigation -->
                     <div class="contact-first-section-breadcrumb">
-                        <a href="#">Home</a>
+                        <a href="/">Home</a>
                         <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
                         <span>Contact Us</span>
                     </div>
 
                     <!-- Main Title & Description -->
-                    <h1 class="contact-first-section-title">We’re Here to Help You</h1>
+                    <h1 class="contact-first-section-title">Contact Neurostar Hospital, Kakinada</h1>
                     <p class="contact-first-section-desc">
                         Have questions or need assistance? Our team is ready to help you with the best care and support.
                     </p>
@@ -281,7 +281,7 @@
 
                     <!-- Map Floating Card -->
                     <div class="contactus_section_map_card position-absolute top-0 start-0 m-3 p-3 bg-white rounded-3 shadow-sm border d-none d-sm-block">
-                        <h6 class="fw-bold mb-1">Neurostar Multispeciality Hospital</h6>
+                        <h6 class="fw-bold mb-1">Neurostar Multi Speciality Hospital</h6>
                         <p class="mb-1 text-black small">67-19-1, opp. Ashram School, Nagamalli Thota, Kakinada - 533003</p>
                         <a href="https://www.google.com/maps/search/?api=1&query=Neurostar+Multispeciality+Hospital+Kakinada" target="_blank" class="text-primary fw-semibold small text-decoration-none">
                             Directions <i class="bi bi-box-arrow-up-right ms-1"></i>
@@ -307,7 +307,7 @@
                     <div class="contactus_section_cta_box text-center p-4 rounded-3">
                         <h5 class="fw-bold text-dark mb-2">Need Immediate Help?</h5>
                         <p class="text-black small mb-3">Our emergency team is available 24x7</p>
-                        <a href="tel:+91 9121476777" class="btn btn-outline-primary text-dark fw-bold px-4 py-2 w-100 d-flex align-items-center justify-content-center gap-2">
+                        <a href="tel:+919121476777" class="btn btn-outline-primary text-dark fw-bold px-4 py-2 w-100 d-flex align-items-center justify-content-center gap-2">
                             <i class="bi bi-telephone-fill text-danger"></i>
                             <span>Call Emergency</span>
                             <span class="fw-bold text-primary ms-2">+91 9121476777</span>
@@ -370,7 +370,7 @@
                         <img src="./assets/img/patient-sevices.png" style="width: 50px; height: 50px;" alt="">
                     </div>
                     <h6 class="fw-bold mb-1">Specialised Service</h6>
-                    <small class="text-black d-block">Best health care services for patients</small>
+                    <small class="text-black d-block">Care from specialist doctors</small>
                 </div>
             </div>
 

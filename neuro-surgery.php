@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Neurosurgery
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Neurosurgery
         </nav>
-        <h1 class="ns-hero-title">Neurosurgery Care</h1>
+        <h1 class="ns-hero-title">Neurosurgery in Kakinada</h1>
         <p class="ns-hero-subtitle">Advanced surgical treatments for complex brain, spine & nerve conditions</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our neurosurgery department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Neurosurgery department provides best surgical treatments for patients suffering from critical conditions of the central and peripheral nervous system. Our world-class team of neurosurgeons combines vast clinical experience with ultra-modern surgical equipment to treat brain tumors, complex spinal disorders, head trauma, and Vascular Problems.
+              Our neurosurgery team operates on the brain, spine and nerves. Patients usually come to us with a brain tumour, a head injury, bleeding in the brain, a slipped disc pressing on a nerve, or back and leg pain that has not improved with medicines. Not everyone with these problems needs an operation, so we first examine you, study your scans and tell you plainly whether surgery is likely to help.
             </p>
             <div class="collapse" id="moreNeurosurgeryContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -136,7 +136,7 @@
             </li>
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
-              <span>Round-the-clock dedicated Neuro Intensive Care Unit (NICU) support</span>
+              <span>Neuro ICU care after surgery, day and night</span>
             </li>
           </ul>
         </div>
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -175,9 +175,9 @@
           </div>
           <div class="ns-dept-tags">
             <a href="neurology.php" class="ns-dept-tag">Neurology</a>
-            <a href="emergency.php" class="ns-dept-tag">Emergency &amp; Trauma Care</a>
-            <a href="neuroradiology.php" class="ns-dept-tag">Neuroradiology</a>
-            <a href="critical-care.php" class="ns-dept-tag">Critical Care & NICU</a>
+            <a href="accidents-and-trauma-care.php" class="ns-dept-tag">Emergency &amp; Trauma Care</a>
+            <a href="radiology.php" class="ns-dept-tag">Radiology</a>
+            <a href="critical-care.php" class="ns-dept-tag">Critical Care</a>
           </div>
         </div>
 
@@ -192,8 +192,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

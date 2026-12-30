@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Emergency & Trauma Care
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Emergency & Trauma Care
         </nav>
-        <h1 class="ns-hero-title">Accidents &amp; Trauma Care</h1>
+        <h1 class="ns-hero-title">Accident and Emergency Care in Kakinada</h1>
         <p class="ns-hero-subtitle">24/7 Rapid-response critical care for acute trauma, accidents & medical emergencies</p>
       </div>
     </div>
@@ -27,15 +27,15 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our emergency department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our 24/7 Accidents & Emergency Trauma Center is fully equipped to deliver immediate, life-saving critical care for severe injuries, road accidents, and medical emergencies. Backed by an round-the-clock team of trauma surgeons, emergency physicians, and critical care nurses, we ensure rapid triage, swift diagnostic evaluation, and immediate stabilization during the critical "Golden Hour."
+              Our emergency department is open 24 hours for road accidents, falls, head injuries, broken bones and sudden illness. Patients are checked when they arrive, and the most serious cases are treated first. X-ray, CT scan, operation theatre and ICU are in the same building, so an injured person does not have to be moved to another hospital for these.
             </p>
             <div class="collapse" id="moreTraumaCareContent">
               <p class="service_description pt-2">
-                Our emergency unit features dedicated resuscitation bays, immediate operating theater availability, advanced life-support ambulances, and instant access to CT scans and blood banks. We specialize in managing complex polytrauma, severe traumatic brain injuries (TBI), spinal cord trauma, compound fractures, and acute neurovascular crises with zero delay.
+                Our emergency unit features dedicated resuscitation bays, immediate operating theater availability, advanced life-support ambulances, and instant access to CT scans and blood banks. We specialize in managing complex polytrauma, severe traumatic brain injuries (TBI), spinal cord trauma, compound fractures, and sudden problems of the brain and blood vessels.
               </p>
             </div>
             
@@ -51,12 +51,12 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
-              <span>24/7 Level-1 polytrauma & accident resuscitation emergency care</span>
+              <span>24-hour care for multiple injuries & accident resuscitation emergency care</span>
             </li>
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
@@ -118,17 +118,17 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
-              <span>Zero-wait triage system prioritizing critical, life-threatening cases</span>
+              <span>The most serious patients are treated first</span>
             </li>
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
-              <span>Golden Hour protocol maximizes survival and recovery potential</span>
+              <span>Quick treatment in the first hour after an injury</span>
             </li>
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">What happens when you arrive</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -192,8 +192,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-ambulance me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone-fill me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone-fill me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

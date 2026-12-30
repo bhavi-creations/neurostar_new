@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Pediatrics
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Pediatrics
         </nav>
-        <h1 class="ns-hero-title">Pediatric &amp; Child Care</h1>
+        <h1 class="ns-hero-title">Pediatric and Newborn Care in Kakinada</h1>
         <p class="ns-hero-subtitle">Comprehensive, compassionate medical care for infants, children, and adolescents</p>
       </div>
     </div>
@@ -27,15 +27,15 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our pediatrics department</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Pediatrics Department is dedicated to providing exceptional medical care for children from birth through adolescence. Our team of experienced pediatricians, neonatologists, and pediatric nurses understands that children require specialized medical attention delivered with patience and extreme care. We focus on preventive medicine, accurate diagnosis, and effective treatment for a wide range of childhood illnesses and developmental conditions.
+              Our pediatrics department cares for newborns, children and teenagers. Parents bring children for fever, cough, vomiting, loose motions, allergies, vaccinations, and checks on growth and development. Bring your child’s vaccination card and any old prescriptions to the first visit. A baby under 3 months with fever should be seen the same day, without waiting.
             </p>
             <div class="collapse" id="morePediatricContent">
               <p class="service_description pt-2">
-                We offer a complete care, from routine well-baby checkups and vaccinations to advanced neonatal intensive care (NICU) for critically ill newborns. Our child-friendly environment is designed to minimize anxiety for both the patient and the parents. We work closely with families to ensure the healthy physical, emotional, and social development of your child at every stage of growth.
+                We offer complete care, from routine well-baby checkups and vaccinations to advanced neonatal intensive care (NICU) for critically ill newborns. Our child-friendly environment is designed to minimize anxiety for both the patient and the parents. We work closely with families to ensure the healthy physical, emotional, and social development of your child at every stage of growth.
               </p>
             </div>
             
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">What we treat</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,13 +118,13 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
-              <span>Expert care from Board-Certified Pediatricians and Neonatologists</span>
+              <span>Care by a children and newborn specialist</span>
             </li>
             <li class="ns-check-item">
               <i class="bi bi-check-circle ns-check-icon"></i>
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">How your visit works</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -174,8 +174,7 @@
             <h2 class="ns-card-title">Related Departments</h2>
           </div>
           <div class="ns-dept-tags">
-            <a href="gynecology.php" class="ns-dept-tag">Obstetrics &amp; Gynecology</a>
-            <a href="pediatrics.php" class="ns-dept-tag">Pediatrics</a>
+            <a href="gynecology.php" class="ns-dept-tag">Gynecology</a>
             <a href="accidents-and-trauma-care.php" class="ns-dept-tag">Emergency &amp; Trauma Care</a>
           </div>
         </div>
@@ -191,8 +190,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

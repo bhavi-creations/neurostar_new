@@ -6,9 +6,9 @@
     <div class="row">
       <div class="col-lg-8 ns-hero-content">
         <nav class="ns-breadcrumb">
-          <a href="Home.php">Home</a> &rsaquo; <a href="#">Services</a> &rsaquo; Critical Care
+          <a href="/">Home</a> &rsaquo; <a href="specilities.php">Specialities</a> &rsaquo; Critical Care
         </nav>
-        <h1 class="ns-hero-title">Critical Care &amp; Intensive Care Unit (ICU)</h1>
+        <h1 class="ns-hero-title">Critical Care and ICU in Kakinada</h1>
         <p class="ns-hero-subtitle">Round-the-clock specialized monitoring and life-support for critically ill patients</p>
       </div>
     </div>
@@ -27,11 +27,11 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-activity"></i></div>
-            <h2 class="ns-card-title">Service Overview</h2>
+            <h2 class="ns-card-title">About our intensive care unit</h2>
           </div>
           <div class="ns-card-body">
             <p class="service_description">
-              At NeuroStar Hospital, our Critical Care Department provides 24/7 advanced intensive care to patients suffering from severe, life-threatening medical and surgical conditions. Managed by certified intensivists, critical care nurses, and multidisciplinary specialists, our Intensive Care Units (ICU) offer continuous physiological monitoring and immediate life-saving interventions in a highly controlled environment.
+              The intensive care unit (ICU) is for patients who need close watching and support for breathing, blood pressure or other organs. People are admitted here after a stroke, heart attack, head injury, severe infection or major surgery. ICU doctors and nurses look after patients day and night. Families can ask the team about the patient’s condition and the plan of treatment.
             </p>
             <div class="collapse" id="moreCriticalCareContent">
               <p class="service_description pt-2">
@@ -51,7 +51,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-list-check"></i></div>
-            <h2 class="ns-card-title">What's Included</h2>
+            <h2 class="ns-card-title">Care given in the ICU</h2>
           </div>
           <ul class="ns-check-grid">
             <li class="ns-check-item">
@@ -118,7 +118,7 @@
         <!-- 4. Benefits -->
         <div class="ns-card">
           <div class="ns-card-header">
-            <div class="ns-icon-badge"><i class="bi bi-sparkles"></i></div>
+            <div class="ns-icon-badge"><i class="bi bi-stars"></i></div>
             <h2 class="ns-card-title">Benefits</h2>
           </div>
           <ul class="ns-check-grid">
@@ -145,7 +145,7 @@
         <div class="ns-card">
           <div class="ns-card-header">
             <div class="ns-icon-badge"><i class="bi bi-diagram-3"></i></div>
-            <h2 class="ns-card-title">Process / Workflow</h2>
+            <h2 class="ns-card-title">What happens in the ICU</h2>
           </div>
           <ul class="ns-process-list">
             <li class="ns-process-item">
@@ -176,7 +176,6 @@
           <div class="ns-dept-tags">
             <a href="accidents-and-trauma-care.php" class="ns-dept-tag">Emergency &amp; Trauma Care</a>
             <a href="neurology.php" class="ns-dept-tag">Neurology</a>
-            <a href="critical-care.php" class="ns-dept-tag">Critical Care</a>
             <a href="radiology.php" class="ns-dept-tag">Radiology &amp; Diagnostics</a>
           </div>
         </div>
@@ -192,8 +191,8 @@
           <a href="appointment.php" class="ns-btn-cta-orange mb-3 text-center text-decoration-none">
             <i class="bi bi-calendar-event me-2"></i>Book Appointment
           </a>
-          <a href="tel:8341713713" class="ns-btn-cta-outline text-center text-decoration-none">
-            <i class="bi bi-telephone me-2"></i>Call 8341713713
+          <a href="tel:+919121476777" class="ns-btn-cta-outline text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>Call 91214 76777
           </a>
         </div>
       </div>

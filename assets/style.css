@@ -11697,3 +11697,6 @@ section[class^="aboutus_section_"] {
 .index-new-all-service-section .service-card:hover {
     transform: translateY(-5px);
 }
+
+/* Keep the "Get in touch" box below the menu */
+.ns-sidebar-cta.sticky-top { top: 110px; z-index: 10; }
