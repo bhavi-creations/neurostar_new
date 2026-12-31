@@ -11700,8 +11700,3 @@ section[class^="aboutus_section_"] {
 
 /* Keep the "Get in touch" box below the menu */
 .ns-sidebar-cta.sticky-top { top: 110px; z-index: 10; }
-
-/* Home page, About section: stop the 4px sideways scroll on small laptops */
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  .index-fourth-section .row.g-lg-5 { --bs-gutter-x: 2.5rem; }
-}
