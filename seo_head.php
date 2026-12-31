@@ -4,7 +4,7 @@
  * Prints one title, one description, the canonical address, sharing tags and schema for the page.
  * Include it once inside <head>, in place of the old <title> line.
  *
- * Article page (fullblog.php) only: before the shared header is included, set
+ * Article page (fullblog.php) only: before header.php is included, set
  *   $seo_blog = ['title' => ..., 'desc' => ..., 'image' => ..., 'date' => 'YYYY-MM-DD'];
  * from the values fullblog.php already reads. The present 8 articles also work without it.
  */

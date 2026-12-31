@@ -2,7 +2,7 @@
 /**
  * page_faqs.php
  * Shows the common questions of the present page. The text comes from seo_data.php.
- * Include it once in the shared footer file, directly before <footer class="neurostar-footer-section ...">.
+ * Include it once in footer.php, directly before <footer class="neurostar-footer-section ...">.
  * Pages without questions print nothing.
  */
 (function () {
