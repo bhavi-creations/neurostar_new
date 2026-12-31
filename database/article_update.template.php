@@ -10,14 +10,29 @@ if (strlen(APPROVAL_DIGEST) !== 64) {
     http_response_code(404);
     exit;
 }
-if ($_SERVER['REQUEST_METHOD'] === 'GET') {
-    exit('Neurostar article update is ready. Open Apply-articles-PRIVATE.html on your computer to confirm. No changes were made by this visit.');
-}
-$approval = $_POST['approval'] ?? '';
-if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !is_string($approval) || strlen($approval) !== 64
-    || !hash_equals(APPROVAL_DIGEST, hash('sha256', $approval))) {
-    http_response_code(403);
-    exit('Use the private confirmation page paired with this upload.');
+$cli = PHP_SAPI === 'cli';
+if ($cli) {
+    // Only the operator in the deployed site directory can run this from a shell.
+    if ($argc !== 2 || $argv[1] !== '--apply') {
+        fwrite(STDERR, "No changes made. Run php neurostar-articles-20261231.php --apply from the deployed website directory.\n");
+        exit(2);
+    }
+    if (!is_file(__DIR__ . '/fullblog.php') || !is_file(__DIR__ . '/db.connection/db_connection.php')) {
+        fwrite(STDERR, "Missing fullblog.php or db.connection/db_connection.php. Check the AWS deployment directory.\n");
+        exit(2);
+    }
+    // Use the same database configuration as the live virtual host.
+    $_SERVER['SERVER_NAME'] = 'neurostarhospital.com';
+} else {
+    if ($_SERVER['REQUEST_METHOD'] === 'GET') {
+        exit('Neurostar article update is ready. Open Apply-articles-PRIVATE.html on your computer to confirm. No changes were made by this visit.');
+    }
+    $approval = $_POST['approval'] ?? '';
+    if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !is_string($approval) || strlen($approval) !== 64
+        || !hash_equals(APPROVAL_DIGEST, hash('sha256', $approval))) {
+        http_response_code(403);
+        exit('Use the private confirmation page paired with this upload.');
+    }
 }
 
 // The only permitted operation is this fixed migration. Never accept SQL or article text over HTTP.
@@ -73,8 +88,16 @@ try {
     if (isset($conn) && $conn instanceof mysqli) {
         $conn->rollback();
     }
+    if ($cli) {
+        fwrite(STDERR, "Update stopped (code " . (int) $error->getCode() . "). " . $reason . "\n");
+        exit(1);
+    }
     http_response_code(409);
     exit('Article update stopped. ' . $reason . ' No article changes were committed.');
+}
+if ($cli) {
+    printf("Verified 8 articles in the database. %d posts changed.\n", (int) $rows[0]['changed']);
+    exit(0);
 }
 ?>
 <!doctype html>
