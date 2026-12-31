@@ -19,9 +19,9 @@ RewriteRule ^neuroradiology\.php$ https://neurostarhospital.com/radiology.php [R
 RewriteCond %{HTTP_HOST} ^neurostarhospital\.com$ [NC]
 RewriteRule ^vascular-surgery\.php$ https://neurostarhospital.com/Vascular-surgery.php [R=301,L]
 
-# Send the small WebP copy of a picture when optimize-images.php has made one
-RewriteCond %{DOCUMENT_ROOT}/$1.webp -f
-RewriteRule ^((?:assets|admin/uploads)/.+\.(?:png|jpe?g))$ /$1.webp [NC,L,T=image/webp]
+# Look beside the requested image, including when the site runs in a subfolder.
+RewriteCond %{REQUEST_FILENAME}.webp -f
+RewriteRule ^((?:assets|admin/uploads)/.+\.(?:png|jpe?g))$ $1.webp [NC,L,T=image/webp]
 </IfModule>
 
 # Browsers keep pictures for one month, CSS and scripts for one week
