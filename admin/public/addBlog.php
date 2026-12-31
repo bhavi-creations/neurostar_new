@@ -27,9 +27,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $telugu_main_content = isset($_POST['telugu_main_content']) ? trim($_POST['telugu_main_content']) : '';
     $telugu_full_content = isset($_POST['telugu_full_content']) ? trim($_POST['telugu_full_content']) : '';
 
-    $section1_content = $_POST['section1_content'] ?? '';
-    $section2_content = $_POST['section2_content'] ?? '';
-    $section3_content = $_POST['section3_content'] ?? '';
+    // An omitted section on the edit form must keep its stored content.
+    $missingSection = $blog_id > 0 ? null : '';
+    $section1_content = $_POST['section1_content'] ?? $missingSection;
+    $section2_content = $_POST['section2_content'] ?? $missingSection;
+    $section3_content = $_POST['section3_content'] ?? $missingSection;
 
     $hashtags = $_POST['hashtags'] ?? '';
     $keypoints = $_POST['keypoints'] ?? '';
@@ -95,11 +97,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         SET title=?, slug=?, main_content=?, full_content=?, 
             telugu_title=?, telugu_main_content=?, telugu_full_content=?,
             hashtags=?, keypoints=?,
-            title_image=?, main_image=?, video=?, 
+            title_image=COALESCE(NULLIF(?, ''), title_image),
+            main_image=COALESCE(NULLIF(?, ''), main_image),
+            video=COALESCE(NULLIF(?, ''), video),
             service=?,
-            section1_content=?, section1_image=?,
-            section2_content=?, section2_image=?,
-            section3_content=?, section3_image=?
+            section1_content=COALESCE(?, section1_content), section1_image=COALESCE(NULLIF(?, ''), section1_image),
+            section2_content=COALESCE(?, section2_content), section2_image=COALESCE(NULLIF(?, ''), section2_image),
+            section3_content=COALESCE(?, section3_content), section3_image=COALESCE(NULLIF(?, ''), section3_image)
         WHERE id=?");
 
         if (!$stmt) {

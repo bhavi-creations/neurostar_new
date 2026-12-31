@@ -157,7 +157,7 @@ if ($service_result && $service_result->num_rows > 0) {
                                     <label>Title Image</label>
                                     <input type="file" name="title_image" class="form-control">
                                     <?php if ($title_image) { ?>
-                                        <img src="../../uploads/photos/<?= $title_image ?>" class="mt-2" style="max-width:150px;">
+                                        <img src="../uploads/photos/<?= rawurlencode($title_image) ?>" class="mt-2" style="max-width:150px;">
                                     <?php } ?>
                                 </div>
 
@@ -165,7 +165,7 @@ if ($service_result && $service_result->num_rows > 0) {
                                     <label>Main Image</label>
                                     <input type="file" name="main_image" class="form-control">
                                     <?php if ($main_image) { ?>
-                                        <img src="../../uploads/photos/<?= $main_image ?>" class="mt-2" style="max-width:200px;">
+                                        <img src="../uploads/photos/<?= rawurlencode($main_image) ?>" class="mt-2" style="max-width:200px;">
                                     <?php } ?>
                                 </div>
 
@@ -173,7 +173,7 @@ if ($service_result && $service_result->num_rows > 0) {
                                     <label>Video</label>
                                     <input type="file" name="video" class="form-control">
                                     <?php if ($video) { ?>
-                                        <a href="../../uploads/videos/<?= $video ?>" target="_blank" class="d-block mt-1">View Current Video</a>
+                                        <a href="../uploads/videos/<?= rawurlencode($video) ?>" target="_blank" class="d-block mt-1">View Current Video</a>
                                     <?php } ?>
                                 </div>
 
@@ -186,14 +186,11 @@ if ($service_result && $service_result->num_rows > 0) {
                                     <label>Section 1 Image</label>
                                     <input type="file" name="section1_image" class="form-control">
                                     <?php if ($section1_image) { ?>
-                                        <img src="../../uploads/photos/<?= $section1_image ?>" class="mt-2" style="max-width:200px;">
+                                        <img src="../uploads/photos/<?= rawurlencode($section1_image) ?>" class="mt-2" style="max-width:200px;">
                                     <?php } ?>
                                 </div>
 
                                 <input type="hidden" name="id" value="<?= $blog_id ?>">
-                                <input type="hidden" name="old_title_image" value="<?= $title_image ?>">
-                                <input type="hidden" name="old_main_image" value="<?= $main_image ?>">
-                                <input type="hidden" name="old_section1_image" value="<?= $section1_image ?>">
 
                                 <button type="submit" class="btn btn-success px-5">Update Blog</button>
 

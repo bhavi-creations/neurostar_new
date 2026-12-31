@@ -3,6 +3,7 @@
 SET NAMES utf8mb4 COLLATE utf8mb4_general_ci;
 SET @ready = 0;
 CREATE TABLE IF NOT EXISTS blogs_before_20261231 LIKE blogs;
+CREATE TABLE IF NOT EXISTS services_before_20261231 LIKE services;
 
 CREATE TEMPORARY TABLE ns_references (
     slug VARCHAR(255) PRIMARY KEY,
@@ -115,6 +116,11 @@ SELECT COUNT(*) = 8 AND COUNT(DISTINCT slug) = 8 AND COUNT(CASE WHEN
     THEN 1 END) = 8 INTO @ready
 FROM ns_edits;
 
+-- Save the category list before adding anything, once per installation.
+INSERT INTO services_before_20261231
+SELECT s.* FROM services s
+WHERE @ready AND NOT EXISTS (SELECT 1 FROM blogs_before_20261231);
+
 INSERT INTO blogs_before_20261231
 SELECT b.* FROM blogs b JOIN ns_edits e ON e.id = b.id
 LEFT JOIN blogs_before_20261231 old ON old.id = b.id
@@ -138,6 +144,7 @@ SET b.service = e.service, b.telugu_title = e.telugu_title,
     b.full_content = e.full_content, b.telugu_full_content = e.telugu_full_content
 WHERE @ready;
 SET @changed = ROW_COUNT();
+-- The upload-only installer validates the staged changes here before committing.
 COMMIT;
 
 DROP TEMPORARY TABLE ns_edits, ns_references;
